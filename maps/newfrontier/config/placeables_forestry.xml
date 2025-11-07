@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeables version="3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="D:\Farming Simulator 2025\shared\xml\schema\savegame_placeables.xsd">
+    <!-- farmersMarket -->
+    <placeable isPreplaced="true" uniqueId="preplaced_farmersMarketUS_d93675aaa380fcfbf6b424d87ab69221">
+        <animatedObjects>
+            <animatedObject time="1.000000" direction="0"/>
+            <animatedObject time="1.000000" direction="0"/>
+            <animatedObject time="1.000000" direction="0"/>
+            <animatedObject time="1.000000" direction="0"/>
+        </animatedObjects>
+    </placeable>
+    <placeable filename="data/placeables/brandless/lightsResidential/streetLight03/streetLight03.xml" uniqueId="placeable266364e55d8da09fb8cae7bcd731c7f8" position="-917.743 31.0297 -413.904" rotation="180.00 -4.97 180.00" age="0.000000" price="120.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/lightsResidential/streetLight03/streetLight03.xml" uniqueId="placeableaad25f2297c24a2524b34418e8637bf8" position="-909.508 31.0297 -435.749" rotation="0.00 32.34 0.00" age="0.000000" price="120.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/lightsResidential/streetLight03/streetLight03.xml" uniqueId="placeable5ca37dbc5149a3f5702fabaf244f27c1" position="-919.424 31.0297 -443.805" rotation="180.00 7.63 -180.00" age="0.000000" price="120.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/lightsResidential/streetLight03/streetLight03.xml" uniqueId="placeable7304d6096b5c261d93add4fdfe7005b4" position="-937.214 31.0297 -430.030" rotation="0.00 -84.36 0.00" age="0.000000" price="120.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/toolSheds/toolShed03/toolShed03.xml" uniqueId="placeable7cac7d8ec3258f03d9c7ba0537566d44" position="-933.320 31.0297 -418.446" rotation="0.00 2.03 0.00" age="0.000000" price="750.000000" farmId="0">
+        <animatedObjects>
+            <animatedObject time="0.000000" direction="0"/>
+        </animatedObjects>
+        <handToolHolders>
+            <handToolHolder index="1" uniqueId="09437927384d3df952070c563b49658c"/>
+            <handToolHolder index="2" uniqueId="fbbb7923437be42276779d9aa75bbd7c"/>
+            <handToolHolder index="3" uniqueId="f7fdbd55bc5789afc4b7f32409c821cb"/>
+            <handToolHolder index="4" uniqueId="891ad2d5e28d8f063e085d468760e79c"/>
+            <handToolHolder index="5" uniqueId="d2e373f3f5770cbdf4b69d3bb98ccc18"/>
+        </handToolHolders>
+    </placeable>
+    <placeable filename="data/placeables/mapUS/decoration/windWheelMedium/windWheelMedium.xml" uniqueId="placeablebc0b530d41cdbb4e354c34113709f5ad" position="-949.652 31.0297 -457.193" rotation="0.00 53.94 0.00" age="0.000000" price="500.000000" farmId="0">
+        <windTurbine headRotation="-103.000000"/>
+    </placeable>
+    <placeable filename="data/placeables/mapEU/brandless/buildings/gardenSheds/gardenShedSmall.xml" uniqueId="placeable6c3a414063fc6eea1e404bc265a1c792" position="-952.994 31.0297 -452.890" rotation="0.00 60.36 0.00" age="0.000000" price="250.000000" farmId="0">
+        <animatedObjects>
+            <animatedObject time="0.000000" direction="0"/>
+        </animatedObjects>
+    </placeable>
+    <!-- farmersMarket end -->
+    <placeable filename="data/placeables/brandless/fences/US/fence13/fence13.xml" uniqueId="placeabledced929d95cea79d5621184bd1b2f07z" position="0.000 -151.000 0.000" rotation="0.00 -0.00 0.00" age="0.000000" price="150.000000" farmId="0">
+        <newFence>
+            <segment start="-905.394 31.0297 -471.032" end="-962.991 31.0297 -471.570" id="SEGMENT"/>
+            <segment start="-962.991 31.0297 -471.570" end="-963.491 31.0297 -399.232" id="SEGMENT"/>
+            <segment start="-963.491 31.0297 -399.232" end="-890.917 31.0297 -397.304" id="SEGMENT"/>
+            <segment start="-890.917 31.0297 -397.304" end="-890.873 31.0297 -401.303" id="END"/>
+            <segment start="-905.394 31.0297 -471.032" end="-901.394 31.0297 -470.965" id="END"/>
+        </newFence>
+    </placeable>
+    <!-- sawmill -->
+    <placeable isPreplaced="true" uniqueId="preplaced_sawmill_437337621e9c6c506305c70d1344f267">
+        <customImage filename="data/placeables/mapUS/sawmillUS/mapIcon_sawmillUS.png"/>
+    </placeable>
+    <placeable filename="data/placeables/brandless/floodLights/level01/floodLight01.xml" uniqueId="placeable0aa25cffabdba76ea0d1b6b3bfca57a9" position="-934.563 38.5525 -690.823" rotation="0.00 43.34 0.00" age="0.000000" price="200.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/floodLights/level01/floodLight01.xml" uniqueId="placeableb8943ad0db222ac18c1397b4e25c1b0a" position="-915.977 38.5525 -701.231" rotation="0.00 -48.62 0.00" age="0.000000" price="200.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/floodLights/level01/floodLight01.xml" uniqueId="placeable7236bf019c2c8de4ac23a1502cb30d1c" position="-916.000 38.5525 -702.201" rotation="180.00 -39.92 180.00" age="0.000000" price="200.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/floodLights/level01/floodLight01.xml" uniqueId="placeablea1b6bde1ddba0862dc08c1e748304b7f" position="-915.981 38.5525 -722.441" rotation="0.00 -42.60 0.00" age="0.000000" price="200.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/floodLights/level01/floodLight01.xml" uniqueId="placeable23023add982a77685d005297b532cf2e" position="-933.086 38.5525 -724.182" rotation="0.00 37.94 0.00" age="0.000000" price="200.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/floodLights/level01/floodLight01.xml" uniqueId="placeable36dc0d0fea9f60ea73c61f49f813c4aa" position="-934.401 38.5525 -712.079" rotation="0.00 37.94 0.00" age="0.000000" price="200.000000" farmId="0"/>
+    <placeable filename="data/placeables/brandless/floodLights/level01/floodLight01.xml" uniqueId="placeablee1ecd24f2932382547c6894c900726c0" position="-934.553 38.5525 -701.429" rotation="0.00 55.32 0.00" age="0.000000" price="200.000000" farmId="0"/>
+    <!-- sawmill end -->
+
+    <!-- vehicle workshop sales -->
+    <placeable filename="$mapdir$/maps/newfrontier/assets/sellingStationVehicles.xml" position="-745.85198975 33.93769836 -12.66639996" rotation="-179.99995422 89.58300018 -179.99995422" sinceVersion="2">
+        <customImage filename="$mapdir$/maps/newfrontier/textures/ui/store_workshop.png"/>
+    </placeable>
+
+    <!-- vehicle store -->
+    <placeable modName="FS25_NewFrontier" filename="$moddir$FS25_NewFrontier/maps/newfrontier/assets/vehicleShopHotSpot.xml" position="-756.1005249 33.93813324 -54.29536819" rotation="0 0 0" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="$mapdir$/maps/newfrontier/textures/ui/store_vehicleshop.png"/>
+    </placeable>
+
+    <placeable isPreplaced="true" uniqueId="preplaced_streetLight03_48d8f77abe178a13b9aecbca61f28e6a"/>
+    <placeable filename="$mapdir$/maps/newfrontier/assets/buyingStationDiesel.xml" position="-759.83325195 34.39690018 -23.28326225" rotation="179.99998474 88.71944427 179.99998474" sinceVersion="2"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_trailerHouse_2cfa3b8b394365504f877d76d40a0ab8" farmId="1" boughtWithFarmlandOverwrite="true" canBeDeletedOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_buildableFarmHouse01_0589f17619e2e6193ae6665bf8883a11" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_buildableFarmHouse01_47d4491abd06466f72ef4cbe9173cab5" boughtWithFarmlandOverwrite="true"/>
+
+    <placeable modName="FS25_NewFrontier" filename="$moddir$FS25_NewFrontier/maps/newfrontier/assets/animalShopHotSpot.xml" position="-891.100 31.396 -464.972" rotation="0 0 0" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="$mapdir$/maps/newfrontier/textures/ui/store_animaldealer.png"/>
+    </placeable>
+
+    <!-- FENCES ANIMAL DEALER -->
+    <placeable filename="data/placeables/brandless/fences/husbandries/cowFence/cowFence.xml" uniqueId="placeablea2a66959e84169db1bbedc594ce90541" position="0.000 -151.000 0.000" rotation="0.00 -0.00 0.00" age="0.000000" price="100.000000" farmId="0" sinceVersion="3">
+        <newFence>
+            <segment start="-917.385 32.796 -519.367" end="-916.729 34.006 -555.703" id="SEGMENT"/>
+            <segment start="-916.729 34.006 -555.703" end="-862.884 34.281 -549.220" id="SEGMENT"/>
+            <segment start="-862.884 34.281 -549.220" end="-864.925 33.194 -516.517" id="SEGMENT"/>
+            <segment start="-864.925 33.194 -516.517" end="-917.385 32.796 -519.367" id="SEGMENT"/>
+            <segment start="-862.310 31.868 -480.215" end="-889.306 31.757 -480.972" id="SEGMENT"/>
+            <segment start="-889.306 31.757 -480.972" end="-897.958 31.837 -485.305" id="SEGMENT"/>
+            <segment start="-897.958 31.837 -485.305" end="-906.942 31.810 -485.447" id="SEGMENT"/>
+            <segment start="-906.942 31.810 -485.447" end="-906.202 32.712 -514.274" id="SEGMENT"/>
+            <segment start="-906.202 32.712 -514.274" end="-863.660 33.059 -512.314" id="SEGMENT"/>
+            <segment start="-863.660 33.059 -512.314" end="-862.310 31.868 -480.215" id="SEGMENT"/>
+        </newFence>
+    </placeable>
+    <placeable filename="data/placeables/brandless/fences/husbandries/level01/fencesFarmLevel01.xml" uniqueId="placeablefad718c35b334e58d5e2a627aecbdb00" position="0.000 -151.000 0.000" rotation="0.00 -0.00 0.00" age="0.000000" price="100.000000" farmId="0" sinceVersion="3">
+        <newFence>
+            <segment start="-911.709 32.685 -514.635" end="-911.142 31.616 -478.040" id="SEGMENT"/>
+            <segment start="-911.142 31.616 -478.040" end="-947.702 31.576 -478.351" id="SEGMENT"/>
+            <segment start="-947.702 31.576 -478.351" end="-945.187 32.544 -514.865" id="SEGMENT"/>
+            <segment start="-945.187 32.544 -514.865" end="-911.709 32.685 -514.635" id="SEGMENT"/>
+        </newFence>
+    </placeable>
+    <placeable filename="data/placeables/brandless/fences/husbandries/sheepNetFence/sheepNetFence.xml" uniqueId="placeable3a5659ccad5a4796f932665a83533b81" position="0.000 -151.000 0.000" rotation="0.00 -0.00 0.00" age="0.000000" price="100.000000" farmId="0" sinceVersion="3">
+        <newFence>
+            <segment start="-910.488 31.696 -481.291" end="-897.897 31.737 -481.481" id="SEGMENT"/>
+            <segment start="-897.897 31.737 -481.481" end="-893.422 31.672 -478.238" id="SEGMENT"/>
+            <segment start="-893.422 31.672 -478.238" end="-893.874 31.525 -471.941" id="SEGMENT"/>
+            <segment start="-893.874 31.525 -471.941" end="-910.439 31.490 -472.010" id="SEGMENT"/>
+            <segment start="-910.488 31.696 -481.291" end="-910.442 31.504 -472.691" id="SEGMENT"/>
+        </newFence>
+    </placeable>
+    <placeable filename="data/placeables/brandless/fences/husbandries/level03/fencesFarmLevel03.xml" uniqueId="placeable6c161fa8a8ac3eb33609540cbe1c80ea" position="0.000 -151.000 0.000" rotation="0.00 -0.00 0.00" age="0.000000" price="100.000000" farmId="0" sinceVersion="3">
+        <newFence>
+            <segment start="-862.388 31.757 -476.320" end="-863.462 31.077 -432.849" id="SEGMENT"/>
+            <segment start="-863.462 31.077 -432.849" end="-883.906 31.074 -435.479" id="SEGMENT"/>
+            <segment start="-883.906 31.074 -435.479" end="-883.426 31.651 -475.965" id="SEGMENT"/>
+            <segment start="-883.426 31.651 -475.965" end="-862.388 31.757 -476.320" id="SEGMENT"/>
+        </newFence>
+    </placeable>
+    <placeable filename="data/placeables/brandless/fences/US/fence13/fence13.xml" uniqueId="placeabledced929d95cea79d5621184bd1b2f07e" position="0.000 -151.000 0.000" rotation="0.00 -0.00 0.00" age="0.000000" price="150.000000" farmId="0" sinceVersion="3">
+        <newFence>
+            <segment start="-905.394 31.030 -471.032" end="-962.991 31.439 -471.570" id="SEGMENT"/>
+            <segment start="-962.991 31.030 -471.570" end="-963.491 30.851 -399.232" id="SEGMENT"/>
+            <segment start="-963.491 31.030 -399.232" end="-890.917 30.962 -397.304" id="SEGMENT"/>
+            <segment start="-890.917 31.030 -397.304" end="-890.873 30.973 -401.304" id="END"/>
+            <segment start="-905.394 31.030 -471.032" end="-901.395 31.488 -470.965" id="END"/>
+        </newFence>
+    </placeable>
+    <!-- warehouse -->
+    <placeable filename="$mapdir$/maps/newfrontier/assets/warehouseNewFrontier.xml" uniqueId="nfwarehouse" position="-952.45849609 30.92040253 -406.99606323" rotation="179.99995422 0.89105964 179.99996948" farmId="0" sinceVersion="3"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_streetLight03_316bb8be338d06a9b6e632a2b61dc344" sinceVersion="3"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_f2317ebef93541caa01461ba8bdd8798" sinceVersion="3"/>
+</placeables>

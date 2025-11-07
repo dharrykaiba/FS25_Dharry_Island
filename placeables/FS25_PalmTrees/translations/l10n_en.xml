@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+
+
+
+
+<l10n><elements><e k="Nintendo Controller" v="Nintendo Controller" tag="0"/>
+<e k="splitType_palm" v="Palm"/>
+
+<e k="treeType_palm" v="Palm"/>
+
+
+<e k="storeItem_palm_stage01" v="Palm Sapling"/>
+<e k="storeItem_CaliPalm02_stage02" v="Young Palm"/>
+<e k="storeItem_palm_stage03" v="Small Palm"/>
+<e k="storeItem_palm_stage04" v="Medium Palm"/>
+<e k="storeItem_palm_stage05" v="Large Palm"/>
+<e k="storeItem_palm_stage06" v="Old Palm"/>
+		
+</elements>
+
+    <texts>
+		<!-- Allgemeines -->
+		<text name="storeItem_CaliPalm02_stage02"									text="Young Palm" />
+<!--         <text name="input_SCREEN_CLICK"									text="Toggle display" />
+		<text name="modtitle" 											text="Stralsunder Brewery - beer production" />
+		<text name="filltype_wheatbeer" 								text="Wheat beer" />
+		<text name="filltype_barleybeer" 								text="Barley beer" />
+		<text name="filltype_honeybeer" 								text="Honey beer" />
+		<text name="filltype_strawberrybeer" 							text="Strawberry beer" />
+		<text name="brewery_factory" 									text="Stralsunder Brewery" />
+		<text name="brewery_sellpoint" 									text="Brewery - Beerhouse" />
+		<text name="pallet_barleybeer" 									text="Barley beer pallet" />
+		<text name="pallet_wheatbeer" 									text="Wheat beer pallet" />
+		<text name="pallet_honeybeer" 									text="Honey beer pallet" />
+		<text name="pallet_strawberrybeer" 								text="Strawberry beer pallet" />
+		<text name="brewery_beerPub" 									text="Pub w beer" />
+		<text name="shopItem_seedFactory"								text="Seed and fertilizer factory" />
+		<text name="function_seedFactory"								text="A factory for the production of seeds or fertilizers." />  -->   		
+
+
+	</texts>
+
+</l10n>
+		

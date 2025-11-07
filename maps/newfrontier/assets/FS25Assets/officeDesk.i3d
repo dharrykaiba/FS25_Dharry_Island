@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="officeDesk.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="$data/maps/mapUS/textures/props/gameplay/collectibles/officeDesk_diffuse.png"/>
+    <File fileId="2" filename="$data/maps/mapUS/textures/props/gameplay/collectibles/officeDesk_normal.png"/>
+    <File fileId="3" filename="$data/maps/mapUS/textures/props/gameplay/collectibles/officeDesk_specular.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert1" materialId="1157" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="officeDesk_mat" materialId="1189">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="officeDesk.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="officeDesk" lockedgroup="true" translation="831.559 53.072 412.474" rotation="3.48297e-08 -75 -3.60585e-08" lodDistance="0 10" lodBlending="false" clipDistance="65" nodeId="6694">
+      <Shape name="LOD0" shapeId="1" nodeId="6695" castsShadows="true" receiveShadows="true" materialIds="1189">
+        <Shape name="townSign" translation="-0.436889 0.362707 0.510925" shapeId="2" nodeId="6696" castsShadows="true" receiveShadows="true" materialIds="1189"/>
+        <Shape name="col" shapeId="3" static="true" collisionFilterMask="0xfffffbff" nodeId="6697" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1157"/>
+      </Shape>
+      <Shape name="LOD1" shapeId="4" nodeId="6698" castsShadows="true" receiveShadows="true" materialIds="1189">
+        <Shape name="townSign" translation="-0.436889 0.362707 0.510925" shapeId="5" nodeId="6699" castsShadows="true" receiveShadows="true" materialIds="1189"/>
+      </Shape>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="iso-8859-1"?>
+<i3D name="transportSpots.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+    <Asset>
+        <Export program="GIANTS Editor 64bit" version="10.0.3"/>
+    </Asset>
+    <Files/>
+    <Materials/>
+    <Shapes/>
+    <Scene>
+        <TransformGroup name="transportTreeSpots" nodeId="52155">
+            <TransformGroup name="spot01" translation="477.962 23.8107 29.6109" rotation="0.111398 -7.23197 1.79748" nodeId="52156">
+                <TransformGroup name="tree1" translation="-0.0750046 0.32 0.319885" rotation="-90 -90 0" nodeId="52157"/>
+                <TransformGroup name="tree2" translation="0 0.32 0.959961" rotation="-90 -90 0" nodeId="52158"/>
+                <TransformGroup name="tree3" translation="-7.62939e-06 0.319977 1.59991" rotation="-90 -90 0" nodeId="52159"/>
+                <TransformGroup name="tree4" translation="0.0750122 0.32 2.23999" rotation="-90 -90 0" nodeId="52160"/>
+                <TransformGroup name="tree5" translation="0.0750046 0.32 2.88007" rotation="-90 -90 0" nodeId="52161"/>
+                <TransformGroup name="tree6" translation="0.0750046 0.32 3.52002" rotation="-90 -90 0" nodeId="52162"/>
+                <TransformGroup name="tree7" translation="0.0750198 0.319984 4.15997" rotation="-90 -90 0" nodeId="52163"/>
+                <TransformGroup name="tree8" translation="-0.0750046 0.319984 4.79999" rotation="-90 -90 0" nodeId="52164"/>
+                <TransformGroup name="tree9" translation="-0.0750046 0.87999 0.640076" rotation="-90 -90 0" nodeId="52165"/>
+                <TransformGroup name="tree10" translation="7.62939e-06 0.87999 1.28003" rotation="-90 -90 0" nodeId="52166"/>
+                <TransformGroup name="tree11" translation="-0.0750122 0.87999 1.91998" rotation="-90 -90 0" nodeId="52167"/>
+                <TransformGroup name="tree12" translation="0.0749817 0.879997 2.55988" rotation="-90 -90 0" nodeId="52168"/>
+                <TransformGroup name="tree13" translation="-0.0749893 0.87999 3.20001" rotation="-90 -90 0" nodeId="52169"/>
+                <TransformGroup name="tree14" translation="-0.0750046 0.87999 3.84003" rotation="-90 -90 0" nodeId="52170"/>
+                <TransformGroup name="tree15" translation="0.0750046 0.87999 4.47986" rotation="-90 -90 0" nodeId="52171"/>
+                <TransformGroup name="tree16" translation="0.0749893 1.44 0.959961" rotation="-90 -90 0" nodeId="52172"/>
+                <TransformGroup name="tree17" translation="0.0749969 1.43999 1.60004" rotation="-90 -90 0" nodeId="52173"/>
+                <TransformGroup name="tree18" translation="0.0749969 1.44 2.23999" rotation="-90 -90 0" nodeId="52174"/>
+                <TransformGroup name="tree19" translation="1.52588e-05 1.43999 2.87994" rotation="-90 -90 0" nodeId="52175"/>
+                <TransformGroup name="tree20" translation="0.0750046 1.43999 3.5199" rotation="-90 -90 0" nodeId="52176"/>
+                <TransformGroup name="tree21" translation="1.52588e-05 1.43999 4.1601" rotation="-90 -90 0" nodeId="52177"/>
+            </TransformGroup>
+            <TransformGroup name="spot02" translation="464.915 24 96.2144" rotation="174.989 71.2379 179.324" nodeId="52178">
+                <TransformGroup name="tree1" translation="-0.00012207 0.319992 0.320038" rotation="-90 -90 0" nodeId="52179"/>
+                <TransformGroup name="tree2" translation="0.0748901 0.319992 0.960022" rotation="-90 -90 0" nodeId="52180"/>
+                <TransformGroup name="tree3" translation="0.0748901 0.320011 1.60004" rotation="-90 -90 0" nodeId="52181"/>
+                <TransformGroup name="tree4" translation="0 0.320004 2.23999" rotation="-90 -90 0" nodeId="52182"/>
+                <TransformGroup name="tree5" translation="-0.0751343 0.32 2.88004" rotation="-90 -90 0" nodeId="52183"/>
+                <TransformGroup name="tree6" translation="0 0.32 3.52008" rotation="-90 -90 0" nodeId="52184"/>
+                <TransformGroup name="tree7" translation="-0.00012207 0.320004 4.16" rotation="-90 -90 0" nodeId="52185"/>
+                <TransformGroup name="tree8" translation="-0.0750732 0.320007 4.80005" rotation="-90 -90 0" nodeId="52186"/>
+                <TransformGroup name="tree9" translation="0 0.879997 0.640045" rotation="-90 -90 0" nodeId="52187"/>
+                <TransformGroup name="tree10" translation="0.0748291 0.880005 1.28006" rotation="-90 -90 0" nodeId="52188"/>
+                <TransformGroup name="tree11" translation="0.0748901 0.879993 1.92004" rotation="-90 -90 0" nodeId="52189"/>
+                <TransformGroup name="tree12" translation="-0.0751343 0.880013 2.56" rotation="-90 -90 0" nodeId="52190"/>
+                <TransformGroup name="tree13" translation="-0.0750732 0.880001 3.20001" rotation="-90 -90 0" nodeId="52191"/>
+                <TransformGroup name="tree14" translation="-0.0751343 0.880001 3.83997" rotation="-90 -90 0" nodeId="52192"/>
+                <TransformGroup name="tree15" translation="0.0749512 0.879982 4.48004" rotation="-90 -90 0" nodeId="52193"/>
+            </TransformGroup>
+            <TransformGroup name="spot03" translation="306.599 25.5361 363.177" rotation="172.882 37.9039 173.48" nodeId="52194">
+                <TransformGroup name="tree1" translation="0.00012207 0.320007 0.319763" rotation="-90 -90 0" nodeId="52195"/>
+                <TransformGroup name="tree2" translation="0.0750732 0.320007 0.9599" rotation="-90 -90 0" nodeId="52196"/>
+                <TransformGroup name="tree3" translation="0.000244141 0.320007 1.59979" rotation="-90 -90 0" nodeId="52197"/>
+                <TransformGroup name="tree4" translation="0.00012207 0.32 2.23999" rotation="-90 -90 0" nodeId="52198"/>
+                <TransformGroup name="tree5" translation="-0.0748901 0.32 2.88" rotation="-90 -90 0" nodeId="52199"/>
+                <TransformGroup name="tree6" translation="0.0751953 0.32 3.5199" rotation="-90 -90 0" nodeId="52200"/>
+                <TransformGroup name="tree7" translation="0.0750732 0.320015 4.15985" rotation="-90 -90 0" nodeId="52201"/>
+                <TransformGroup name="tree8" translation="0.0750732 0.320007 4.79987" rotation="-90 -90 0" nodeId="52202"/>
+                <TransformGroup name="tree9" translation="0.000244141 0.320007 5.43988" rotation="-90 -90 0" nodeId="52203"/>
+                <TransformGroup name="tree10" translation="0.0750732 0.320015 6.07977" rotation="-90 -90 0" nodeId="52204"/>
+                <TransformGroup name="tree11" translation="-0.0748901 0.319992 6.71997" rotation="-90 -90 0" nodeId="52205"/>
+                <TransformGroup name="tree12" translation="0.0750732 0.32 7.35986" rotation="-90 -90 0" nodeId="52206"/>
+                <TransformGroup name="tree13" translation="0.00012207 0.32 7.99976" rotation="-90 -90 0" nodeId="52207"/>
+                <TransformGroup name="tree14" translation="-0.0748901 0.319992 8.64001" rotation="-90 -90 0" nodeId="52208"/>
+                <TransformGroup name="tree15" translation="0.0750732 0.320007 9.27979" rotation="-90 -90 0" nodeId="52209"/>
+                <TransformGroup name="tree16" translation="0.0750732 0.87999 0.639771" rotation="-90 -90 0" nodeId="52210"/>
+                <TransformGroup name="tree17" translation="0.00012207 0.880013 1.27991" rotation="-90 -90 0" nodeId="52211"/>
+                <TransformGroup name="tree18" translation="0.000244141 0.87999 1.9198" rotation="-90 -90 0" nodeId="52212"/>
+                <TransformGroup name="tree19" translation="0.000183105 0.879997 2.55988" rotation="-90 -90 0" nodeId="52213"/>
+                <TransformGroup name="tree20" translation="0.0750732 0.879997 3.19989" rotation="-90 -90 0" nodeId="52214"/>
+                <TransformGroup name="tree21" translation="0.0751953 0.879997 3.83984" rotation="-90 -90 0" nodeId="52215"/>
+                <TransformGroup name="tree22" translation="0.00012207 0.880005 4.47986" rotation="-90 -90 0" nodeId="52216"/>
+                <TransformGroup name="tree23" translation="-0.0748901 0.880005 5.11981" rotation="-90 -90 0" nodeId="52217"/>
+                <TransformGroup name="tree24" translation="0 0.880005 5.75989" rotation="-90 -90 0" nodeId="52218"/>
+                <TransformGroup name="tree25" translation="0.0750732 0.880005 6.39978" rotation="-90 -90 0" nodeId="52219"/>
+                <TransformGroup name="tree26" translation="0.00012207 0.879997 7.03986" rotation="-90 -90 0" nodeId="52220"/>
+                <TransformGroup name="tree27" translation="0.0751953 0.880005 7.67987" rotation="-90 -90 0" nodeId="52221"/>
+                <TransformGroup name="tree28" translation="-0.0747681 0.880013 8.31989" rotation="-90 -90 0" nodeId="52222"/>
+                <TransformGroup name="tree29" translation="-0.0750122 0.879997 8.9599" rotation="-90 -90 0" nodeId="52223"/>
+            </TransformGroup>
+            <TransformGroup name="spot04" translation="-16.9953 22.9873 369.259" rotation="174.46 -5.38441 177.422" nodeId="52224">
+                <TransformGroup name="tree1" translation="0.0750732 0.32 0.319885" rotation="-90 -90 0" nodeId="52225"/>
+                <TransformGroup name="tree2" translation="-0.0749512 0.320011 0.959869" rotation="-90 -90 0" nodeId="52226"/>
+                <TransformGroup name="tree3" translation="-0.0749512 0.320015 1.59988" rotation="-90 -90 0" nodeId="52227"/>
+                <TransformGroup name="tree4" translation="0.0751343 0.320004 2.23981" rotation="-90 -90 0" nodeId="52228"/>
+                <TransformGroup name="tree5" translation="0.0750122 0.320007 2.87994" rotation="-90 -90 0" nodeId="52229"/>
+                <TransformGroup name="tree6" translation="0.0750122 0.320011 3.51999" rotation="-90 -90 0" nodeId="52230"/>
+                <TransformGroup name="tree7" translation="0.0750122 0.32 4.15997" rotation="-90 -90 0" nodeId="52231"/>
+                <TransformGroup name="tree8" translation="-0.0749512 0.880005 0.639923" rotation="-90 -90 0" nodeId="52232"/>
+                <TransformGroup name="tree9" translation="6.10352e-05 0.880016 1.27988" rotation="-90 -90 0" nodeId="52233"/>
+                <TransformGroup name="tree10" translation="-0.0750122 0.880013 1.91992" rotation="-90 -90 0" nodeId="52234"/>
+                <TransformGroup name="tree11" translation="0.0750732 0.879997 2.55988" rotation="-90 -90 0" nodeId="52235"/>
+                <TransformGroup name="tree12" translation="-0.0750122 0.880009 3.19986" rotation="-90 -90 0" nodeId="52236"/>
+                <TransformGroup name="tree13" translation="-0.0748901 0.880009 3.83994" rotation="-90 -90 0" nodeId="52237"/>
+            </TransformGroup>
+            <TransformGroup name="spot05" translation="-329.987 23 116.213" rotation="179.79 -55.0293 -179.744" nodeId="52238">
+                <TransformGroup name="tree1" translation="0.0750732 0.319996 0.320007" rotation="-90 -90 0" nodeId="52239"/>
+                <TransformGroup name="tree2" translation="0 0.32 0.959991" rotation="-90 -90 0" nodeId="52240"/>
+                <TransformGroup name="tree3" translation="-0.0748901 0.32 1.59991" rotation="-90 -90 0" nodeId="52241"/>
+                <TransformGroup name="tree4" translation="-0.0749512 0.32 2.24002" rotation="-90 -90 0" nodeId="52242"/>
+                <TransformGroup name="tree5" translation="0.0750122 0.320004 2.87997" rotation="-90 -90 0" nodeId="52243"/>
+                <TransformGroup name="tree6" translation="0.0750122 0.319996 3.52002" rotation="-90 -90 0" nodeId="52244"/>
+                <TransformGroup name="tree7" translation="0.0751343 0.320004 4.15994" rotation="-90 -90 0" nodeId="52245"/>
+                <TransformGroup name="tree8" translation="-0.0749512 0.319992 4.79993" rotation="-90 -90 0" nodeId="52246"/>
+                <TransformGroup name="tree9" translation="0.0750732 0.319996 5.44003" rotation="-90 -90 0" nodeId="52247"/>
+                <TransformGroup name="tree10" translation="0.0749512 0.320004 6.07999" rotation="-90 -90 0" nodeId="52248"/>
+                <TransformGroup name="tree11" translation="-0.0750122 0.879993 0.640045" rotation="-90 -90 0" nodeId="52249"/>
+                <TransformGroup name="tree12" translation="0.0749512 0.879993 1.27997" rotation="-90 -90 0" nodeId="52250"/>
+                <TransformGroup name="tree13" translation="0.0750122 0.880001 1.92007" rotation="-90 -90 0" nodeId="52251"/>
+                <TransformGroup name="tree14" translation="-0.0750732 0.879997 2.56006" rotation="-90 -90 0" nodeId="52252"/>
+                <TransformGroup name="tree15" translation="-0.0750122 0.879997 3.20001" rotation="-90 -90 0" nodeId="52253"/>
+                <TransformGroup name="tree16" translation="-0.00012207 0.879993 3.84003" rotation="-90 -90 0" nodeId="52254"/>
+                <TransformGroup name="tree17" translation="-0.0750122 0.879997 4.48007" rotation="-90 -90 0" nodeId="52255"/>
+                <TransformGroup name="tree18" translation="0.0749512 0.880001 5.11993" rotation="-90 -90 0" nodeId="52256"/>
+                <TransformGroup name="tree19" translation="0 0.879993 5.76004" rotation="-90 -90 0" nodeId="52257"/>
+            </TransformGroup>
+            <TransformGroup name="spot06" translation="-384.887 22.9741 35.8051" rotation="-179.05 3.099 -177.819" nodeId="52258">
+                <TransformGroup name="tree1" translation="-0.0748291 0.319992 0.319824" rotation="-90 -90 0" nodeId="52259"/>
+                <TransformGroup name="tree2" translation="-0.0749512 0.32 0.959961" rotation="-90 -90 0" nodeId="52260"/>
+                <TransformGroup name="tree3" translation="0.00012207 0.320007 1.59998" rotation="-90 -90 0" nodeId="52261"/>
+                <TransformGroup name="tree4" translation="0.0750122 0.319992 2.23987" rotation="-90 -90 0" nodeId="52262"/>
+                <TransformGroup name="tree5" translation="-0.0748291 0.32 2.87994" rotation="-90 -90 0" nodeId="52263"/>
+                <TransformGroup name="tree6" translation="0.0751343 0.32 3.51996" rotation="-90 -90 0" nodeId="52264"/>
+                <TransformGroup name="tree7" translation="0.0751343 0.320015 4.15997" rotation="-90 -90 0" nodeId="52265"/>
+                <TransformGroup name="tree8" translation="-0.0748291 0.32 4.79987" rotation="-90 -90 0" nodeId="52266"/>
+                <TransformGroup name="tree9" translation="0.0751343 0.32 5.43988" rotation="-90 -90 0" nodeId="52267"/>
+                <TransformGroup name="tree10" translation="6.10352e-05 0.319992 6.08008" rotation="-90 -90 0" nodeId="52268"/>
+                <TransformGroup name="tree11" translation="-0.0749512 0.880005 0.639893" rotation="-90 -90 0" nodeId="52269"/>
+                <TransformGroup name="tree12" translation="0.00012207 0.880013 1.28003" rotation="-90 -90 0" nodeId="52270"/>
+                <TransformGroup name="tree13" translation="0.00012207 0.879997 1.91998" rotation="-90 -90 0" nodeId="52271"/>
+                <TransformGroup name="tree14" translation="0.00012207 0.879997 2.56012" rotation="-90 -90 0" nodeId="52272"/>
+                <TransformGroup name="tree15" translation="-0.0749512 0.87999 3.19989" rotation="-90 -90 0" nodeId="52273"/>
+                <TransformGroup name="tree16" translation="0.0750122 0.879997 3.8399" rotation="-90 -90 0" nodeId="52274"/>
+                <TransformGroup name="tree17" translation="-0.0749512 0.87999 4.47986" rotation="-90 -90 0" nodeId="52275"/>
+                <TransformGroup name="tree18" translation="-0.0749512 0.87999 5.12" rotation="-90 -90 0" nodeId="52276"/>
+                <TransformGroup name="tree19" translation="0.0750122 0.87999 5.76001" rotation="-90 -90 0" nodeId="52277"/>
+            </TransformGroup>
+            <TransformGroup name="spot07" translation="-396.857 22.64 15.9041" rotation="-0.431665 86.3854 0.618257" nodeId="52278">
+                <TransformGroup name="tree1" translation="0.0749512 0.32 0.320007" rotation="-90 -90 0" nodeId="52279"/>
+                <TransformGroup name="tree2" translation="0.0749512 0.319984 0.960052" rotation="-90 -90 0" nodeId="52280"/>
+                <TransformGroup name="tree3" translation="-3.05176e-05 0.32 1.60004" rotation="-90 -90 0" nodeId="52281"/>
+                <TransformGroup name="tree4" translation="-9.15527e-05 0.32 2.24005" rotation="-90 -90 0" nodeId="52282"/>
+                <TransformGroup name="tree5" translation="-0.0750427 0.32 2.88" rotation="-90 -90 0" nodeId="52283"/>
+                <TransformGroup name="tree6" translation="-6.10352e-05 0.319984 3.52002" rotation="-90 -90 0" nodeId="52284"/>
+                <TransformGroup name="tree7" translation="0.0749207 0.319984 4.16003" rotation="-90 -90 0" nodeId="52285"/>
+                <TransformGroup name="tree8" translation="-0.0750122 0.32 4.80005" rotation="-90 -90 0" nodeId="52286"/>
+                <TransformGroup name="tree9" translation="0.0749512 0.319984 5.44006" rotation="-90 -90 0" nodeId="52287"/>
+                <TransformGroup name="tree10" translation="-9.15527e-05 0.32 6.08002" rotation="-90 -90 0" nodeId="52288"/>
+                <TransformGroup name="tree11" translation="-3.05176e-05 0.879997 0.640076" rotation="-90 -90 0" nodeId="52289"/>
+                <TransformGroup name="tree12" translation="0.0748901 0.879997 1.27997" rotation="-90 -90 0" nodeId="52290"/>
+                <TransformGroup name="tree13" translation="0 0.879997 1.92004" rotation="-90 -90 0" nodeId="52291"/>
+                <TransformGroup name="tree14" translation="-3.05176e-05 0.879997 2.56006" rotation="-90 -90 0" nodeId="52292"/>
+                <TransformGroup name="tree15" translation="0.0749512 0.879982 3.20001" rotation="-90 -90 0" nodeId="52293"/>
+                <TransformGroup name="tree16" translation="-0.0750122 0.880005 3.83997" rotation="-90 -90 0" nodeId="52294"/>
+                <TransformGroup name="tree17" translation="0.0748901 0.879997 4.48004" rotation="-90 -90 0" nodeId="52295"/>
+                <TransformGroup name="tree18" translation="0 0.880013 5.12003" rotation="-90 -90 0" nodeId="52296"/>
+                <TransformGroup name="tree19" translation="-6.10352e-05 0.87999 5.76007" rotation="-90 -90 0" nodeId="52297"/>
+            </TransformGroup>
+            <TransformGroup name="spot08" translation="219.352 22.7641 -336.631" rotation="-4.59734 -51.3447 3.8479" nodeId="52298">
+                <TransformGroup name="tree1" translation="0.0750122 0.319996 0.319946" rotation="-90 -90 0" nodeId="52299"/>
+                <TransformGroup name="tree2" translation="0.0750122 0.319988 0.959961" rotation="-90 -90 0" nodeId="52300"/>
+                <TransformGroup name="tree3" translation="-6.10352e-05 0.319988 1.59985" rotation="-90 -90 0" nodeId="52301"/>
+                <TransformGroup name="tree4" translation="0.0750122 0.319992 2.23999" rotation="-90 -90 0" nodeId="52302"/>
+                <TransformGroup name="tree5" translation="-0.0750122 0.319992 2.87988" rotation="-90 -90 0" nodeId="52303"/>
+                <TransformGroup name="tree6" translation="6.10352e-05 0.319984 3.51978" rotation="-90 -90 0" nodeId="52304"/>
+                <TransformGroup name="tree7" translation="-0.0750122 0.879993 0.639893" rotation="-90 -90 0" nodeId="52305"/>
+                <TransformGroup name="tree8" translation="0 0.879993 1.27991" rotation="-90 -90 0" nodeId="52306"/>
+                <TransformGroup name="tree9" translation="-0.0750122 0.879993 1.91992" rotation="-90 -90 0" nodeId="52307"/>
+                <TransformGroup name="tree10" translation="-6.10352e-05 0.879997 2.55994" rotation="-90 -90 0" nodeId="52308"/>
+                <TransformGroup name="tree11" translation="0.0750122 0.87999 3.19995" rotation="-90 -90 0" nodeId="52309"/>
+            </TransformGroup>
+        </TransformGroup>
+    </Scene>
+    <UserAttributes>
+        <UserAttribute nodeId="52156">
+            <Attribute name="numRows" type="integer" value="3"/>
+            <Attribute name="numTreesPerRow" type="integer" value="8"/>
+            <Attribute name="sizeX" type="float" value="5.5"/>
+            <Attribute name="sizeY" type="float" value="1.4"/>
+            <Attribute name="sizeZ" type="float" value="3.5"/>
+        </UserAttribute>
+        <UserAttribute nodeId="52178">
+            <Attribute name="numRows" type="integer" value="2"/>
+            <Attribute name="numTreesPerRow" type="integer" value="8"/>
+            <Attribute name="sizeX" type="float" value="5.5"/>
+            <Attribute name="sizeY" type="float" value="1.4"/>
+            <Attribute name="sizeZ" type="float" value="10.5"/>
+        </UserAttribute>
+        <UserAttribute nodeId="52194">
+            <Attribute name="numRows" type="integer" value="2"/>
+            <Attribute name="numTreesPerRow" type="integer" value="15"/>
+            <Attribute name="sizeX" type="float" value="5.5"/>
+            <Attribute name="sizeY" type="float" value="1.4"/>
+            <Attribute name="sizeZ" type="float" value="10.5"/>
+        </UserAttribute>
+        <UserAttribute nodeId="52224">
+            <Attribute name="numRows" type="integer" value="2"/>
+            <Attribute name="numTreesPerRow" type="integer" value="7"/>
+            <Attribute name="sizeX" type="float" value="5.5"/>
+            <Attribute name="sizeY" type="float" value="1.4"/>
+            <Attribute name="sizeZ" type="float" value="4.9"/>
+        </UserAttribute>
+        <UserAttribute nodeId="52238">
+            <Attribute name="numRows" type="integer" value="2"/>
+            <Attribute name="numTreesPerRow" type="integer" value="10"/>
+            <Attribute name="sizeX" type="float" value="5.5"/>
+            <Attribute name="sizeY" type="float" value="1.4"/>
+            <Attribute name="sizeZ" type="float" value="7"/>
+        </UserAttribute>
+        <UserAttribute nodeId="52258">
+            <Attribute name="numRows" type="integer" value="2"/>
+            <Attribute name="numTreesPerRow" type="integer" value="10"/>
+            <Attribute name="sizeX" type="float" value="5.5"/>
+            <Attribute name="sizeY" type="float" value="1.4"/>
+            <Attribute name="sizeZ" type="float" value="7"/>
+        </UserAttribute>
+        <UserAttribute nodeId="52278">
+            <Attribute name="numRows" type="integer" value="2"/>
+            <Attribute name="numTreesPerRow" type="integer" value="10"/>
+            <Attribute name="sizeX" type="float" value="5.5"/>
+            <Attribute name="sizeY" type="float" value="1.4"/>
+            <Attribute name="sizeZ" type="float" value="7"/>
+        </UserAttribute>
+        <UserAttribute nodeId="52298">
+            <Attribute name="numRows" type="integer" value="2"/>
+            <Attribute name="numTreesPerRow" type="integer" value="6"/>
+            <Attribute name="sizeX" type="float" value="5.5"/>
+            <Attribute name="sizeY" type="float" value="1.4"/>
+            <Attribute name="sizeZ" type="float" value="4.2"/>
+        </UserAttribute>
+    </UserAttributes>
+</i3D>

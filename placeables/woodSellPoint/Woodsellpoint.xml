@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="sellingStation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>WOOD SELLING POINT</name>
+        <functions>
+            <function>Selling Wood Station</function>
+        </functions>
+        
+        <image>placeables/icons/mapIcon_Woodsellpoint.png</image>
+        <price>1</price>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+		<canBeSold>true</canBeSold>		
+        <showInStore>true</showInStore>
+        <rotation>0</rotation>
+        <brand>LIZARD</brand>
+        <species>placeable</species>
+        <category>sellingPoints</category>
+	<brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>sellingPoints</tab>
+        </brush>
+        
+        <vertexBufferMemoryUsage>1464</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>216</indexBufferMemoryUsage>
+        <textureMemoryUsage>174864</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+      
+ <base>  	<filename>placeables/woodSellPoint/Woodsellpoint.i3d</filename>  <canBeRenamed>false</canBeRenamed>  </base>
+
+ <placement useRandomYRotation="false" useManualYRotation="true" />
+
+
+     <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+
+   <indoorAreas></indoorAreas>    
+  
+     <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart1" endNode="tipOcclusionUpdateAreaEnd1"/>
+        </updateAreas>
+    </ai>
+
+	
+	<sellingStation>
+        <woodTrigger fillTypes="WOOD" aiNode="aiNode" triggerNode="woodTrigger" activationTriggerNode="playerInteractionTrigger"/>
+    </sellingStation>
+
+    <hotspots>
+          <hotspot type="UNLOADING"  linkNode="mapPosition" teleportNode="mapPosition" />
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="mapPosition"   filename="$data/shared/assets/marker/markerIconExclamationMark.i3d" />
+		<triggerMarker node="0>3|0" adjustToGround="true" />
+        <triggerMarker node="0>3|1" adjustToGround="true" />
+        <triggerMarker node="0>3|2" adjustToGround="true" />
+        <triggerMarker node="0>3|3" adjustToGround="true" />
+    </triggerMarkers>
+
+
+  
+
+   <i3dMappings>
+        <i3dMapping id="woodTrigger" node="0>0" />       
+        <i3dMapping id="playerInteractionTrigger" node="0>1" />   
+        <i3dMapping id="tipOcclusionUpdateAreaStart1" node="0>5" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd1" node="0>5|0" />    
+        <i3dMapping id="aiNode" node="0>6" />
+        <i3dMapping id="mapPosition" node="0>7" />
+    </i3dMappings>
+
+
+
+</placeable>

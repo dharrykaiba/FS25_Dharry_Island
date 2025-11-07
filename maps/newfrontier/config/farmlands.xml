@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<map xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="D:\Farming Simulator 2025\shared\xml\schema\farmlands.xsd">
+    <farmlands infoLayer="farmlands" pricePerHa="7500">
+        <farmland id="1" priceScale="2.1" npcName="GRANDPA" defaultFarmProperty="true"/>
+        <farmland id="2" priceScale="1.3" npcName="GRANDPA" defaultFarmProperty="true"/>
+        <farmland id="3" priceScale="2.9" npcName="GRANDPA" />
+        <farmland id="4" priceScale="1.8" npcName="GRANDPA" />
+        <farmland id="5" priceScale="2.6" npcName="GRANDPA" />
+        <farmland id="6" priceScale="1.7" npcName="FORESTER" />
+        <farmland id="7" priceScale="2.0" npcName="GRANDPA" />
+        <farmland id="8" priceScale="2.3" npcName="GRANDPA"  />
+        <farmland id="9" priceScale="1.5" npcName="FARMER" />
+        <farmland id="10" priceScale="2.8" npcName="ANIMAL_DEALER" defaultFarmProperty="true"/>
+        <farmland id="11" priceScale="1.6" npcName="FARMER" />
+        <farmland id="12" priceScale="1.0" npcName="FORESTER" />
+        <farmland id="13" priceScale="1.9" npcName="FARMER" />
+        <farmland id="14" priceScale="1.4" npcName="GRANDPA" />
+        <farmland id="15" priceScale="1.2" npcName="HELPER" />
+        <farmland id="16" priceScale="2.5" npcName="ANIMAL_DEALER" />
+        <farmland id="17" priceScale="2.1" npcName="HELPER" />
+        <farmland id="18" priceScale="1.8" npcName="FARMER" />
+        <farmland id="19" priceScale="2.4" npcName="FORESTER" />
+        <farmland id="20" priceScale="2.0" npcName="HELPER" />
+        <farmland id="21" priceScale="1.1" npcName="ANIMAL_DEALER" />
+        <!-- <farmland id="22" priceScale="2.2" npcName="FARMER" />
+        <farmland id="23" priceScale="1.3" npcName="HELPER" />
+        <farmland id="24" priceScale="2.9" npcName="FORESTER" />
+        <farmland id="25" priceScale="1.4" npcName="ANIMAL_DEALER" />
+        <farmland id="26" priceScale="2.8" npcName="FARMER" />
+        <farmland id="27" priceScale="1.7" npcName="HELPER" />
+        <farmland id="28" priceScale="2.6" npcName="FORESTER" />
+        <farmland id="29" priceScale="1.8" npcName="ANIMAL_DEALER" />
+        <farmland id="30" priceScale="2.5" npcName="FARMER" />
+        <farmland id="31" priceScale="1.9" npcName="HELPER" />
+        <farmland id="32" priceScale="3.0" npcName="FORESTER" />
+        <farmland id="33" priceScale="1.2" npcName="ANIMAL_DEALER" />
+        <farmland id="34" priceScale="1.6" npcName="FARMER" />
+        <farmland id="35" priceScale="2.3" npcName="HELPER" />
+        <farmland id="36" priceScale="1.5" npcName="FORESTER" />
+        <farmland id="37" priceScale="2.0" npcName="ANIMAL_DEALER" />
+        <farmland id="38" priceScale="2.1" npcName="FARMER" />
+        <farmland id="39" priceScale="1.4" npcName="HELPER" />
+        <farmland id="40" priceScale="2.7" npcName="FORESTER" />
+        <farmland id="41" priceScale="1.1" npcName="ANIMAL_DEALER" />
+        <farmland id="42" priceScale="2.2" npcName="FARMER" />
+        <farmland id="43" priceScale="1.6" npcName="HELPER" />
+        <farmland id="44" priceScale="2.9" npcName="FORESTER" />
+        <farmland id="45" priceScale="1.5" npcName="ANIMAL_DEALER" />
+        <farmland id="46" priceScale="1.3" npcName="FARMER" />
+        <farmland id="47" priceScale="2.4" npcName="HELPER" />
+        <farmland id="48" priceScale="1.7" npcName="FORESTER" />
+        <farmland id="49" priceScale="1.9" npcName="ANIMAL_DEALER" />
+        <farmland id="50" priceScale="2.6" npcName="FARMER" />
+        <farmland id="51" priceScale="2.0" npcName="HELPER" />
+        <farmland id="52" priceScale="1.8" npcName="FORESTER" />
+        <farmland id="53" priceScale="2.3" npcName="ANIMAL_DEALER" />
+        <farmland id="54" priceScale="1.4" npcName="FARMER" />
+        <farmland id="55" priceScale="1.5" npcName="HELPER" />
+        <farmland id="56" priceScale="2.7" npcName="FORESTER" />
+        <farmland id="57" priceScale="1.2" npcName="ANIMAL_DEALER" />
+        <farmland id="58" priceScale="1.1" npcName="FARMER" />
+        <farmland id="59" priceScale="2.2" npcName="HELPER" />
+        <farmland id="60" priceScale="1.6" npcName="FORESTER" />
+        <farmland id="61" priceScale="2.8" npcName="ANIMAL_DEALER" />
+        <farmland id="62" priceScale="1.3" npcName="FARMER" />
+        <farmland id="63" priceScale="1.9" npcName="HELPER" />
+        <farmland id="64" priceScale="2.4" npcName="FORESTER" />
+        <farmland id="65" priceScale="1.7" npcName="FORESTER" />
+        <farmland id="66" priceScale="1.5" npcName="ANIMAL_DEALER" />
+        <farmland id="67" priceScale="2.1" npcName="FARMER" />
+        <farmland id="68" priceScale="1.4" npcName="HELPER" />
+        <farmland id="69" priceScale="2.9" npcName="FORESTER" /> -->
+        <!-- <farmland id="255" priceScale="1" npcName="FARMER" showOnFarmlandsScreen="false"/>  world -->
+        <!-- <farmland id="93" priceScale="2.288123" npcName="FARMER" showOnFarmlandsScreen="false" />   BGA, farmland bought via placeable -->
+    </farmlands>
+</map>

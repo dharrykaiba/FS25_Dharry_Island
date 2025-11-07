@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="tree" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>CaliPalm01_stage01</name>
+        <functions>
+            <function>$l10n_function_decoration</function>
+        </functions>
+        <image>placeables/FS25_PalmTrees/store_CaliPalm02.png</image>
+
+        <price>70</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>placeable</species>
+        <category>trees</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+
+        <brush>
+            <type>tree</type>
+            <category>landscaping</category>
+            <tab>trees</tab>
+            <parameters>
+                <parameter>palm</parameter> <!-- tree type name -->
+                <parameter>1</parameter> <!-- stage -->
+            </parameters>
+        </brush>
+    </storeData>
+
+    <!-- Used only for store icon generation and store item. Does not use this i3d reference in-game. -->
+    <base>
+        <filename>placeables/FS25_PalmTrees/caliPalm_stage01.i3d</filename>
+    </base>
+
+</placeable>

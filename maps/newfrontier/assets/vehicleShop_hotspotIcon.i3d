@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="vehicleShop_hotspotIcon.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.7"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="$data/shared/assets/marker/markerIconAnimals.i3d"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert1" materialId="9" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="vehicleShop_hotspotIcon.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="hotspot_icon" nodeId="6">
+      <TransformGroup name="teleport" nodeId="7"/>
+      <Shape name="animalLoadingTriggerDealer" translation="11.679 -3.79788 -19.2457" rotation="0 -39.6445 0" shapeId="1" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x110000" nodeId="13" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
+      <ReferenceNode name="markerIconAnimals" translation="11.0882 -4.00213 -23.6559" referenceId="2" nodeId="17"/>
+    </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="13">
+      <Attribute name="animalTypes" type="string" value="pig sheep cow horse"/>
+      <Attribute name="isDealer" type="boolean" value="true"/>
+      <Attribute name="onCreate" type="scriptCallback" value="AnimalLoadingTrigger.onCreate"/>
+      <Attribute name="title" type="string" value="animals_dealer"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

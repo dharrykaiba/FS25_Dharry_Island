@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<map xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../shared/xml/schema/npcs.xsd">
+    <npcs>
+        <npc name="GRANDPA">config/npc/grandpa.xml</npc>
+        <npc name="FORESTER">config/npc/forester.xml</npc>
+        <npc name="FARMER">config/npc/farmer.xml</npc>
+        <npc name="HELPER">config/npc/helper.xml</npc>
+        <npc name="ANIMAL_DEALER">config/npc/animalDealer.xml</npc>		
+		 <npc name="OAG">config/npc/oag.xml</npc>
+		 <npc name="GRANNY">config/npc/granny.xml</npc>
+		 <npc name="3WHEELER">config/npc/man1.xml</npc>
+		 <npc name="SARG_NZ">config/npc/sarg.xml</npc>
+		 <npc name="CAZZ">config/npc/cazz.xml</npc>		
+    </npcs>
+</map>

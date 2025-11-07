@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="sellEverything.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.3"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_diffuse.png"/>
+    <File fileId="3" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_normal.png"/>
+    <File fileId="4" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_specular.png"/>
+    <File fileId="8" filename="$data/placeables/shared/sellingStationGeneric/wheatBottom_diffuse.png"/>
+    <File fileId="9" filename="$data/placeables/shared/sellingStationGeneric/wheatBottom_normal.png"/>
+    <File fileId="5" filename="$data/shaders/placeableShader.xml"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert1" materialId="5" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+    <Material name="lambert1" materialId="6" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="sellingStationGeneric_mat" materialId="7" customShaderId="5">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="wheatBottom_mat" materialId="8" specularColor="0.2 1 0" customShaderId="5">
+      <Texture fileId="8"/>
+      <Normalmap fileId="9"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="sellEverything.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="sellEverything" nodeId="19">
+      <TransformGroup name="clearAreas" nodeId="20">
+        <TransformGroup name="clearArea1Start" translation="2.358 0 -8.822" nodeId="21">
+          <TransformGroup name="clearArea1Width" translation="-4.773 -3.3023e-14 0" nodeId="22"/>
+          <TransformGroup name="clearArea1Height" translation="0 2.91197e-14 17.5" nodeId="23"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="levelAreas" nodeId="24">
+        <TransformGroup name="levelArea1Start" translation="2.358 0 -8.822" nodeId="25">
+          <TransformGroup name="levelArea1Width" translation="-4.773 -3.68707e-07 0" nodeId="26"/>
+          <TransformGroup name="levelArea1Height" translation="0 3.02908e-07 17.5" nodeId="27"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="testAreas" nodeId="28">
+        <TransformGroup name="testArea1Start" translation="2.358 0 -8.822" nodeId="29">
+          <TransformGroup name="testArea1End" translation="-4.773 0 17.5" nodeId="30"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionUpdateAreas" nodeId="31">
+        <TransformGroup name="tipOcclusionUpdateArea1Start" nodeId="32">
+          <TransformGroup name="tipOcclusionUpdateArea1End" nodeId="33"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="sellingStation" scale="1 1 0.5" nodeId="34">
+        <Shape name="unloadTrigger" shapeId="1" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="35" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="6"/>
+        <TransformGroup name="unloadTriggerMarker" nodeId="36"/>
+        <TransformGroup name="unloadTriggerAINode" nodeId="37"/>
+        <Shape name="baleTrigger" shapeId="2" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40040000" nodeId="38" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="6"/>
+        <Shape name="palletTrigger" shapeId="3" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="39" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="6"/>
+        <Shape name="woodSellActivationTrigger" translation="-3.617 0.568 -9.764" scale="1 1 2.02976" shapeId="4" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="40" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="6">
+          <TransformGroup name="woodSellTriggerMarker" translation="0 -1 0" nodeId="41"/>
+        </Shape>
+        <Shape name="woodUnloadTrigger" rotation="0 90 0" shapeId="5" static="true" trigger="true" collisionFilterGroup="0x60000000" collisionFilterMask="0x800" nodeId="42" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="6"/>
+      </TransformGroup>
+      <Shape name="grainGate" lockedgroup="true" rotation="0 90 0" shapeId="6" clipDistance="300" nodeId="43" castsShadows="true" receiveShadows="true" materialIds="7">
+        <Shape name="seedPlane" translation="0 0.110265 -0.000442" shapeId="7" clipDistance="300" nodeId="44" castsShadows="true" receiveShadows="true" materialIds="8"/>
+        <Shape name="colShape" translation="0 0.047765 -0.000442" shapeId="8" static="true" collisionFilterGroup="0x601c" collisionFilterMask="0xfffffbff" nodeId="45" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="6"/>
+        <Shape name="baleTrigger" translation="0 0.688208 0" rotation="0 90 0" shapeId="9" dynamic="true" compound="true" trigger="true" collisionFilterGroup="0x10410ff" collisionFilterMask="0x10410ff" nodeId="46" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="5">
+          <TransformGroup name="unloadTriggerMarker" translation="0 -0.5 0" nodeId="47"/>
+          <TransformGroup name="aiNode" nodeId="48"/>
+        </Shape>
+      </Shape>
+    </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="45">
+      <Attribute name="noTireTracks" type="boolean" value="true"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

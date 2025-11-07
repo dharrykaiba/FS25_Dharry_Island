@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<vehicles xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="D:\Farming Simulator 2025\shared\xml\schema\savegame_vehicles.xsd">
+<vehicle filename="data/vehicles/tajfun/egv65AHK_SG/egv65AHK_SG.xml" uniqueId="vehicle61846a62a8c12f8f02d8b537b20e2e9e" age="0.000000" price="8500.000000" farmId="1" defaultFarmProperty="true" operatingTime="621.269226">
+        <component index="1" position="-757.971 34.472 -48.279" rotation="3.42 37.71 -2.85"/>
+        <component index="2" position="-758.036 35.392 -48.423" rotation="12.72 37.71 -2.85"/>
+        <configuration name="handToolHolder" id="1" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.401244">
+            <wearNode amount="1.000000"/>
+        </wearable>
+        <handToolHolders>
+            <handToolHolder index="1" uniqueId="5d15a67df4eaca6a0ed8d31bea4c5f75"/>
+        </handToolHolders>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/fendt/vario500/vario500.xml" uniqueId="vehicled400368819a5ebcfd213d8eef502fa6a" age="0.000000" price="162000.000000" farmId="1" defaultFarmProperty="true" operatingTime="694896.062500" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-756.303 34.089 -46.133" rotation="-2.21 37.71 -2.85"/>
+        <component index="2" position="-755.515 34.742 -45.156" rotation="-2.10 37.71 -2.67"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="frontloader" id="1" isActive="true"/>
+        <configuration name="design" id="1" isActive="true"/>
+        <configuration name="design2" id="1" isActive="true"/>
+        <configuration name="rimColor" id="1" isActive="true"/>
+        <configuration name="motor" id="1" isActive="false"/>
+        <configuration name="motor" id="3" isActive="true"/>
+        <configuration name="wheel" id="MEDIUM_BKT_agrimaxVFlecto" isActive="false"/>
+        <configuration name="wheel" id="MEDIUM_MITAS_AC65" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.412761">
+            <wearNode amount="1.000000"/>
+        </wearable>
+        <wheels lastConfigId="MEDIUM_MITAS_AC65"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-36.75 -255.87 0.00" translation="0.000 0.000 7.350" zoom="7.350010" fovY="74.432205"/>
+            <camera rotation="-18.00 180.00 0.00" translation="0.000 2.650 -1.100" zoom="2.869243" fovY="80.000000"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="DIESEL" fillLevel="297.000000"/>
+            <unit index="2" fillType="DEF" fillLevel="31.000000"/>
+            <unit index="3" fillType="AIR" fillLevel="2239.142334"/>
+        </fillUnit>
+        <drivable cruiseControl="53" cruiseControlReverse="33"/>
+        <aiFieldWorker isActive="false"/>
+        <aiJobVehicle isAIStartAllowed="true"/>
+        <aiAutomaticSteering courseWasActive="true" isOnField="false"/>
+        <aiModeSelection currentMode="WORKER"/>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="1" moveDown="true" attachedVehicleUniqueId="vehicle61846a62a8c12f8f02d8b537b20e2e9e" inputJointIndex="1"/>
+        </attacherJoints>
+    </vehicle>
+</vehicles>

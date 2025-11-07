@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="sellpointgrate.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.3"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_diffuse.png"/>
+    <File fileId="3" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_normal.png"/>
+    <File fileId="4" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_specular.png"/>
+    <File fileId="8" filename="$data/placeables/shared/sellingStationGeneric/wheatBottom_diffuse.png"/>
+    <File fileId="9" filename="$data/placeables/shared/sellingStationGeneric/wheatBottom_normal.png"/>
+    <File fileId="5" filename="$data/shaders/placeableShader.xml"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert1" materialId="10" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="sellingStationGeneric_mat" materialId="11" customShaderId="5">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="wheatBottom_mat" materialId="15" specularColor="0.2 1 0" customShaderId="5">
+      <Texture fileId="8"/>
+      <Normalmap fileId="9"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="sellpointgrate.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="sellingBales" lockedgroup="true" nodeId="48">
+      <TransformGroup name="sellingStation" translation="42.2536 -0.662136 -1.8177" nodeId="49">
+        <Shape name="unloadTrigger" translation="-42 1 0" shapeId="1" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="50" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+        <Shape name="palletTrigger" translation="-42 2 0" shapeId="2" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="51" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+        <Shape name="baleTrigger" translation="-42 2 0" shapeId="2" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000" nodeId="52" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+        <TransformGroup name="unloadTriggerMarker" translation="-42 0 0" nodeId="53"/>
+        <TransformGroup name="unloadTriggerAINode" translation="-43 0 0" nodeId="54"/>
+        <TransformGroup name="unloadTriggerLinkNode" translation="-42 0 0" nodeId="55"/>
+        <Shape name="aiSpline" translation="-41.0774 4.68228e-07 0.509249" rotation="-180 90 180" shapeId="3" nodeId="56" castsShadows="false" receiveShadows="false"/>
+      </TransformGroup>
+      <Shape name="grainGate" lockedgroup="true" translation="0.820052 -0.047765 -0.737134" rotation="0 90 0" shapeId="4" clipDistance="300" nodeId="58" castsShadows="true" receiveShadows="true" materialIds="11">
+        <Shape name="seedPlane" translation="0 0.110265 -0.000442" shapeId="5" clipDistance="300" nodeId="59" castsShadows="true" receiveShadows="true" materialIds="15"/>
+        <Shape name="colShape" translation="0 0.047765 -0.000442" shapeId="6" static="true" collisionFilterGroup="0x601c" collisionFilterMask="0xfffffbff" nodeId="60" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+      </Shape>
+      <TransformGroup name="tipOcclusionUpdateAreas" rotation="0 -90 0" nodeId="61">
+        <TransformGroup name="tipOcclusionUpdateAreaStart01" translation="-8 0 -7.22475" nodeId="62">
+          <TransformGroup name="tipOcclusionUpdateAreaEnd01" translation="12.2898 0 15" nodeId="63"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="ai" rotation="0 -90 0" nodeId="64">
+        <TransformGroup name="aiUpdateAreaStart01" translation="-8 0 -8" nodeId="65">
+          <TransformGroup name="aiUpdateAreaEnd01" translation="16 0 15" nodeId="66"/>
+        </TransformGroup>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="60">
+      <Attribute name="noTireTracks" type="boolean" value="true"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

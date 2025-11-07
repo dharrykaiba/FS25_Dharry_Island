@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="101">
+    <author>Schultz Modding</author>
+    <version>1.0.0.2</version>
+	<iconFilename>icon_sellEverythingContainer.dds</iconFilename>
+	<title>
+        <en>Sell Everything</en>
+        <de>Alles Verkaufen</de>
+        <fr>Vendre Tout</fr>
+    </title>
+    <description>
+        <en><![CDATA[I have made three different selling points where you can sell all your crops, bales, logs, root crops, products from your factories and animals along with any extra seed and fertilizer. The first is a just a simple selling station and the second is a selling station with some decorative containers. They contain the rename function so they can be used on any map and with other buildings.
+Price $1000
+
+Changelog 1.0.0.2
+Wood Containers Added
+
+Changelog 1.0.0.1
+-Removed Animals Category
+-Fixed IBC containter not selling
+-Added missing FillType Catergories
+]]></en>
+        <de><![CDATA[Ich habe drei verschiedene Verkaufsstellen eingerichtet, an denen Sie alle Ihre Ernten, Ballen, Baumstämme, Hackfrüchte, Produkte aus Ihren Fabriken und Tieren zusammen mit zusätzlichem Saatgut und Dünger verkaufen können. Das erste ist nur eine einfache Verkaufsstation und das zweite ist eine Verkaufsstation mit einigen dekorativen Behältern. Sie enthalten die Umbenennungsfunktion, sodass sie auf jeder Karte und mit anderen Gebäuden verwendet werden können.
+Preis €1000
+
+Änderungsprotokoll 1.0.0.2
+-Holzbehälter hinzugefügt
+
+Änderungsprotokoll 1.0.0.1
+- Kategorie „Tiere“ entfernt
+- Problem mit nicht verkauften IBC-Containern behoben
+- Fehlende FillType-Kategorien hinzugefügt
+]]></de>
+		<fr><![CDATA[J'ai créé trois arguments de vente différents où vous pouvez vendre toutes vos récoltes, balles, bûches, plantes-racines, produits de vos usines et animaux ainsi que toutes les semences et engrais supplémentaires. La première est une simple station de vente et la seconde est une station de vente avec quelques conteneurs décoratifs. Ils contiennent la fonction de renommage afin qu'ils puissent être utilisés sur n'importe quelle carte et avec d'autres bâtiments.
+Prix €1000
+
+Journal des modifications 1.0.0.2
+-Conteneurs en bois ajoutés
+
+Journal des modifications 1.0.0.1
+- Suppression de la catégorie Animaux
+- Correction du problème de non-vente des conteneurs IBC
+- Ajout des catégories FillType manquantes
+]]></fr>
+    </description>
+
+	<multiplayer supported="true" />
+    <storeItems>
+        <storeItem xmlFilename="sellEverythingContainer.xml"/>
+		<storeItem xmlFilename="sellEverything.xml"/>
+		<storeItem xmlFilename="sellEverythingXL.xml"/>
+    </storeItems>
+	
+	<l10n>
+        <text name="function_sellEverything">
+            <en>Place this on your farm to sell product.</en>
+            <de>Platzieren Sie dies auf Ihrer Farm, um Produkte zu verkaufen</de>
+            <fr>Placez-le sur votre ferme pour vendre des produits.</fr>
+        </text>
+    </l10n>
+	
+</modDesc>

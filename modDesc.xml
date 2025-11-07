@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="96" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+    <author>Cazz64, Old Aussie Gamer DHK</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Dharry Island</en>
+    </title>
+
+    <description>
+       <en><![CDATA[Dharry Island]]></en>
+       <de><![CDATA[Dharry Islandh]]></de>
+    </description>
+
+            <iconFilename>preview.png</iconFilename>
+
+    <multiplayer supported="true"/>
+    <maps>
+        <map id="DharryIsland" className="Mission00" filename="$dataS/scripts/mission00.lua" configFilename="config/map.xml" defaultVehiclesXMLFilename="config/vehicles.xml" defaultPlaceablesXMLFilename="config/placeables.xml" defaultHandToolsXMLFilename="config/handTools.xml" defaultItemsXMLFilename="config/items.xml">
+           
+            <title>
+                <en>Dharry Island</en>
+            </title>
+            <description>
+                <en>This is a converted map</en>
+            </description>
+            <iconFilename>preview.png</iconFilename>
+        </map>
+    </maps>
+	
+	
+	
+</modDesc>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<collectibles achievementName="CollectiblesEU" hotspotThreshold="40">
+
+    <group name="default" dialogText="$l10n_collectible_mapEU_all" dialogIntroText="$l10n_collectible_mapEU_intro" />
+
+    <collectible name="apple01" group="default" target="apple01" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple02" group="default" target="apple02" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple03" group="default" target="apple03" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple04" group="default" target="apple04" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple05" group="default" target="apple05" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple06" group="default" target="apple06" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple07" group="default" target="apple07" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple08" group="default" target="apple08" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple09" group="default" target="apple09" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple10" group="default" target="apple10" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple11" group="default" target="apple11" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple12" group="default" target="apple12" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple13" group="default" target="apple13" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple14" group="default" target="apple14" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple15" group="default" target="apple15" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple16" group="default" target="apple16" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple17" group="default" target="apple17" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple18" group="default" target="apple18" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple19" group="default" target="apple19" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple20" group="default" target="apple20" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple21" group="default" target="apple21" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple22" group="default" target="apple22" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple23" group="default" target="apple23" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple24" group="default" target="apple24" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple25" group="default" target="apple25" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple26" group="default" target="apple26" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple27" group="default" target="apple27" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple28" group="default" target="apple28" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple29" group="default" target="apple29" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple30" group="default" target="apple30" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple31" group="default" target="apple31" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple32" group="default" target="apple32" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple33" group="default" target="apple33" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple34" group="default" target="apple34" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple35" group="default" target="apple35" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple36" group="default" target="apple36" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple37" group="default" target="apple37" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple38" group="default" target="apple38" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple39" group="default" target="apple39" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple40" group="default" target="apple40" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple41" group="default" target="apple41" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple42" group="default" target="apple42" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple43" group="default" target="apple43" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple44" group="default" target="apple44" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple45" group="default" target="apple45" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple46" group="default" target="apple46" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple47" group="default" target="apple47" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple48" group="default" target="apple48" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple49" group="default" target="apple49" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+    <collectible name="apple50" group="default" target="apple50" dialogText="$l10n_collectible_mapEU_apple" moneyReward="5000" />
+
+</collectibles>

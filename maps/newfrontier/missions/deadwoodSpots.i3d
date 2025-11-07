@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="deadwoodSpots.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.3"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="deadwoodMissionSpots" nodeId="123942">
+      <TransformGroup name="spot01" translation="-824.34 37.3246 204.998" nodeId="123943"/>
+      <TransformGroup name="spot02" translation="-551.596 36.6534 -353.185" nodeId="123944"/>
+      <TransformGroup name="spot03" translation="-340.424 6.62781 84.5259" nodeId="123945"/>
+      <TransformGroup name="spot04" translation="-610.889 28.4104 220.523" nodeId="123946"/>
+      <TransformGroup name="spot05" translation="-526.499 44.8518 -248.596" nodeId="123947"/>
+      <TransformGroup name="spot06" translation="-168.396 20.1168 -104.984" nodeId="123948"/>
+      <TransformGroup name="spot07" translation="-191.192 47.2118 -374.037" nodeId="123949"/>
+      <TransformGroup name="spot08" translation="34.0005 22.7322 -283.854" nodeId="123950"/>
+      <TransformGroup name="spot09" translation="187.055 22.3094 -560.922" nodeId="123951"/>
+      <TransformGroup name="spot11" translation="302.008 21.4471 -144.994" nodeId="123952"/>
+      <TransformGroup name="spot13" translation="-634.831 49.889 -684.54" nodeId="123953"/>
+      <TransformGroup name="spot14" translation="-135.002 12.734 372.336" nodeId="123954"/>
+      <TransformGroup name="spot15" translation="-652.551 28.75 788.777" nodeId="123955"/>
+      <TransformGroup name="spot16" translation="157.206 22.192 -15.8799" nodeId="123956"/>
+      <TransformGroup name="spot17" translation="394.956 31.6334 -360.04" nodeId="123957"/>
+      <TransformGroup name="spot19" translation="-36.021 15.7457 77.3643" nodeId="123958"/>
+      <TransformGroup name="spot20" translation="-283.648 6.87457 56.1889" nodeId="123959"/>
+      <TransformGroup name="spot21" translation="285.23 26.1747 -666.436" nodeId="123960"/>
+    </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="123943">
+      <Attribute name="radius" type="float" value="35"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123944">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123945">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123946">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123947">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123948">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123949">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123950">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123951">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123952">
+      <Attribute name="radius" type="float" value="75"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123953">
+      <Attribute name="radius" type="float" value="48"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123954">
+      <Attribute name="radius" type="float" value="70"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123955">
+      <Attribute name="radius" type="float" value="30"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123956">
+      <Attribute name="radius" type="float" value="109"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123957">
+      <Attribute name="radius" type="float" value="70"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123958">
+      <Attribute name="radius" type="float" value="70"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123959">
+      <Attribute name="radius" type="float" value="70"/>
+    </UserAttribute>
+    <UserAttribute nodeId="123960">
+      <Attribute name="radius" type="float" value="70"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

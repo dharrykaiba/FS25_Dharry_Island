@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<vehicles xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="D:\Farming Simulator 2025\shared\xml\schema\savegame_vehicles.xsd">
+
+    <vehicle filename="data/vehicles/poettinger/servo25/servo25.xml" uniqueId="vehicle84b2fd6ee4146b38679e2ef089f5644c" age="0.000000" price="14000.000000" farmId="1" defaultFarmProperty="true"  operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-741.455 33.776 -44.193" rotation="1.11 -0.03 -1.78"/>
+        <configuration name="wheel" id="1"/>
+        <boughtConfiguration name="wheel" id="1"/>
+        <washable>
+            <dirtNode amount="0.030124" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.005000">
+            <wearNode amount="0.050012"/>
+        </wearable>
+        <wheels lastConfigId="1"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <plow rotationMax="false" turnAnimTime="0.000000"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/masseyFerguson/series5700S/series5700S.xml" uniqueId="vehiclea48b5563c73ff4c92ccec950c8775b38" age="0.000000" price="110000.000000" farmId="1" defaultFarmProperty="true"  operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-745.361 33.884 -44.496" rotation="1.17 -0.14 -0.99"/>
+        <component index="2" position="-745.353 34.548 -43.042" rotation="1.17 -0.14 -0.98"/>
+        <configuration name="fillUnit" id="1"/>
+        <configuration name="frontloader" id="1"/>
+        <configuration name="motor" id="5"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM700"/>
+        <boughtConfiguration name="fillUnit" id="1"/>
+        <boughtConfiguration name="frontloader" id="1"/>
+        <boughtConfiguration name="motor" id="1"/>
+        <boughtConfiguration name="motor" id="5"/>
+        <boughtConfiguration name="wheel" id="DEFAULT_TRELLEBORG_TM700"/>
+        <washable>
+            <dirtNode amount="0.000092" wetness="0.000000"/>
+            <dirtNode amount="0.000092" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.000092" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.000092" wetness="0.000000"/>
+            <dirtNode amount="0.000092" wetness="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.010000">
+            <wearNode amount="0.400018"/>
+        </wearable>
+        <licensePlates variation="0" characters="153OVD___" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TM700"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-20.00 180.00 0.00" translation="0.000 0.000 5.650" zoom="5.650010" fovY="74.432205"/>
+            <camera rotation="-15.00 180.00 0.00" translation="0.000 2.550 -0.740" zoom="2.655212" fovY="80.000000"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="DIESEL" fillLevel="180.000000"/>
+            <unit index="2" fillType="DEF" fillLevel="25.000000"/>
+            <unit index="3" fillType="AIR" fillLevel="3000.000000"/>
+        </fillUnit>
+        <drivable cruiseControl="42" cruiseControlReverse="42"/>
+        <aiFieldWorker isActive="false"/>
+        <aiJobVehicle isAIStartAllowed="true"/>
+        <aiAutomaticSteering isOnField="false"/>
+        <aiModeSelection currentMode="WORKER"/>
+        <attacherJoints comboDirection="-1"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/farmtech/edk650/edk650.xml" uniqueId="vehiclec9e0a2d0838d8ef0964cb5d2e2b865d9" age="0.000000" price="9000.000000" farmId="1" defaultFarmProperty="true"  operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-749.353 33.937 -44.390" rotation="0.12 0.00 -0.01"/>
+        <configuration name="fillUnit" id="3"/>
+        <configuration name="tensionBelts" id="1"/>
+        <configuration name="trailer" id="2"/>
+        <configuration name="designColor" id="1"/>
+        <configuration name="dischargeable" id="2"/>
+        <configuration name="fillVolume" id="3"/>
+        <configuration name="wheel" id="DEFAULT_BKT_ridemaxFL693M"/>
+        <configuration name="attacherJoint" id="1"/>
+        <configuration name="design" id="3"/>
+        <configuration name="baseColor" id="1"/>
+        <boughtConfiguration name="fillUnit" id="1"/>
+        <boughtConfiguration name="fillUnit" id="3"/>
+        <boughtConfiguration name="tensionBelts" id="1"/>
+        <boughtConfiguration name="trailer" id="1"/>
+        <boughtConfiguration name="trailer" id="2"/>
+        <boughtConfiguration name="designColor" id="1"/>
+        <boughtConfiguration name="dischargeable" id="1"/>
+        <boughtConfiguration name="dischargeable" id="2"/>
+        <boughtConfiguration name="fillVolume" id="1"/>
+        <boughtConfiguration name="fillVolume" id="3"/>
+        <boughtConfiguration name="wheel" id="DEFAULT_BKT_ridemaxFL693M"/>
+        <boughtConfiguration name="attacherJoint" id="1"/>
+        <boughtConfiguration name="design" id="1"/>
+        <boughtConfiguration name="design" id="3"/>
+        <boughtConfiguration name="baseColor" id="1"/>
+        <washable>
+            <dirtNode amount="0.080037" wetness="0.000000"/>
+            <dirtNode amount="0.080037" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.080000" wetness="0.000000"/>
+            <dirtNode amount="0.080037" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.080000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.000000">
+            <wearNode amount="0.000020"/>
+        </wearable>
+        <licensePlates variation="0" characters="153OVD___" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_BKT_ridemaxFL693M"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <trailer tipSideIndex="1" doorState="false" tipAnimationTime="0.000000" tipState="0"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/masseyFerguson/mf8570/mf8570.xml" uniqueId="vehiclea6d66c60c70c87162925018f3b1a4971" age="0.000000" price="104500.000000" farmId="1" defaultFarmProperty="true"  operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-730.553 33.373 -44.282" rotation="0.64 0.09 -3.12"/>
+        <component index="2" position="-730.518 34.066 -45.983" rotation="0.64 0.09 -3.16"/>
+        <configuration name="folding" id="1"/>
+        <configuration name="fillVolume" id="1"/>
+        <configuration name="fillUnit" id="1"/>
+        <configuration name="motor" id="1"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM600"/>
+        <boughtConfiguration name="folding" id="1"/>
+        <boughtConfiguration name="fillVolume" id="1"/>
+        <boughtConfiguration name="fillUnit" id="1"/>
+        <boughtConfiguration name="motor" id="1"/>
+        <boughtConfiguration name="wheel" id="DEFAULT_TRELLEBORG_TM600"/>
+        <washable>
+            <dirtNode amount="0.005048" wetness="0.000000"/>
+            <dirtNode amount="0.005048" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.005000" wetness="0.000000"/>
+            <dirtNode amount="0.005048" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.005000" wetness="0.000000"/>
+            <dirtNode amount="0.005048" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.005000" wetness="0.000000"/>
+            <dirtNode amount="0.005048" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.005000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.000000">
+            <wearNode amount="0.000022"/>
+        </wearable>
+        <licensePlates variation="0" characters="153OVD___" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TM600"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-20.30 180.00 0.00" translation="0.000 0.000 8.400" zoom="8.400009" fovY="74.432205"/>
+            <camera rotation="-28.00 180.00 0.00" translation="0.694 3.299 2.470" zoom="4.178922" fovY="80.000000"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+            <unit index="2" fillType="DIESEL" fillLevel="378.000000"/>
+        </fillUnit>
+        <drivable cruiseControl="27" cruiseControlReverse="15"/>
+        <aiFieldWorker isActive="false"/>
+        <aiJobVehicle isAIStartAllowed="true"/>
+        <aiAutomaticSteering isOnField="false"/>
+        <aiModeSelection currentMode="WORKER"/>
+        <attacherJoints comboDirection="-1"/>
+        <dischargeable isAllowed="true"/>
+        <foldable foldAnimTime="1.000000" isAllowed="true"/>
+        <combine isSwathActive="true" workedHectars="0.000000" numAttachedCutters="0"/>
+        <pipe state="1" isStateChangeAllowed="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/greatPlains/seeder1500/seeder1500.xml" uniqueId="vehicleae180203c1bba715a9f561453752c562" age="0.000000" price="49500.000000" farmId="1" defaultFarmProperty="true"  operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-737.000 33.754 -44.322" rotation="-4.63 -0.14 -2.43"/>
+        <component index="2" position="-736.936 35.148 -46.215" rotation="3.13 -0.14 -2.42"/>
+        <configuration name="fillUnit" id="1"/>
+        <configuration name="rimColor" id="1"/>
+        <configuration name="fillVolume" id="1"/>
+        <configuration name="vehicleType" id="1"/>
+        <configuration name="folding" id="1"/>
+        <configuration name="cover" id="1"/>
+        <configuration name="wheel" id="BKT_DEFAULT"/>
+        <boughtConfiguration name="fillUnit" id="1"/>
+        <boughtConfiguration name="wheel" id="BKT_DEFAULT"/>
+        <boughtConfiguration name="fillVolume" id="1"/>
+        <boughtConfiguration name="vehicleType" id="1"/>
+        <boughtConfiguration name="cover" id="1"/>
+        <boughtConfiguration name="folding" id="1"/>
+        <boughtConfiguration name="rimColor" id="1"/>
+        <washable>
+            <dirtNode amount="0.002305" wetness="0.000000"/>
+            <dirtNode amount="0.002305" wetness="0.000000"/>
+            <dirtNode amount="0.002305" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.002305" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.002305" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.000000">
+            <wearNode amount="0.000431"/>
+        </wearable>
+        <wheels lastConfigId="BKT_DEFAULT"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <foldable foldAnimTime="1.000000" isAllowed="true"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <cover state="0"/>
+        <sowingMachine selectedSeedFruitType="WHEAT" allowsSeedChanging="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/masseyFerguson/mf8570Header/mf8570Header.xml" uniqueId="vehiclea942b179dffdabc7a93d3d3573c357f4" age="0.000000" price="30000.000000" farmId="1" defaultFarmProperty="true" operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-723.959 32.955 -44.395" rotation="0.11 0.01 -3.18"/>
+        <configuration name="designColor" id="1"/>
+        <boughtConfiguration name="designColor" id="1"/>
+        <washable>
+            <dirtNode amount="0.300143" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.030000">
+            <wearNode amount="0.200028"/>
+        </wearable>
+        <cylindered>
+            <movingTool translation="0.000000"/>
+            <movingTool rotation="-22.000000"/>
+        </cylindered>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <fruitExtraObjects lastFruitType="UNKNOWN"/>
+        <cutter cutHeight="0.150000"/>
+    </vehicle>
+
+</vehicles>

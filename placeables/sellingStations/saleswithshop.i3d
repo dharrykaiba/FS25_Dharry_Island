@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="saleswithshop.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.7"/>
+  </Asset>
+
+  <Files>
+    <File fileId="14" filename="$data/maps/mapEU/textures/props/containersDecal_diffuse.png"/>
+    <File fileId="11" filename="$data/maps/mapEU/textures/props/containers_diffuse.png"/>
+    <File fileId="12" filename="$data/maps/mapEU/textures/props/containers_normal.png"/>
+    <File fileId="13" filename="$data/maps/mapEU/textures/props/containers_specular.png"/>
+    <File fileId="2" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_diffuse.png"/>
+    <File fileId="3" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_normal.png"/>
+    <File fileId="4" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGeneric_specular.png"/>
+    <File fileId="8" filename="$data/placeables/shared/sellingStationGeneric/wheatBottom_diffuse.png"/>
+    <File fileId="9" filename="$data/placeables/shared/sellingStationGeneric/wheatBottom_normal.png"/>
+    <File fileId="5" filename="$data/shaders/placeableShader.xml"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="containers_mat" materialId="167">
+      <Texture fileId="11"/>
+      <Normalmap fileId="12"/>
+      <Glossmap fileId="13"/>
+    </Material>
+    <Material name="containersDecal_mat" materialId="168">
+      <Texture fileId="14"/>
+    </Material>
+    <Material name="lambert1" materialId="12" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="sellingStationGeneric_mat" materialId="13" customShaderId="5">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="wheatBottom_mat" materialId="17" specularColor="0.2 1 0" customShaderId="5">
+      <Texture fileId="8"/>
+      <Normalmap fileId="9"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="saleswithshop.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="sellingBales" lockedgroup="true" nodeId="53">
+      <TransformGroup name="sellingStation" translation="42.2536 -0.662136 -1.8177" nodeId="54">
+        <Shape name="unloadTrigger" translation="-42 1 2.28683" scale="1 1 1.57994" shapeId="1" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="55" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12"/>
+        <Shape name="palletTrigger" translation="-42 2 2.24107" scale="1 1 1.55927" shapeId="2" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="56" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12"/>
+        <Shape name="baleTrigger" translation="-42 2 2.25199" scale="1 1 1.56376" shapeId="2" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000" nodeId="57" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12"/>
+        <TransformGroup name="unloadTriggerMarker" translation="-42 0 0" nodeId="58"/>
+        <TransformGroup name="unloadTriggerAINode" translation="-43 0 0" nodeId="59"/>
+        <TransformGroup name="unloadTriggerLinkNode" translation="-42 0 0" nodeId="60"/>
+        <Shape name="aiSpline" translation="-41.0774 4.68228e-07 1.4391" rotation="-180 90 180" scale="0.925044 1 1" shapeId="3" nodeId="61" castsShadows="false" receiveShadows="false"/>
+      </TransformGroup>
+      <Shape name="grainGate" lockedgroup="true" translation="0.820052 -0.047765 0.437084" rotation="0 90 0" scale="1.80807 1 1" shapeId="4" clipDistance="300" nodeId="63" castsShadows="true" receiveShadows="true" materialIds="13">
+        <Shape name="seedPlane" translation="0 0.110265 -0.000442" shapeId="5" clipDistance="300" nodeId="64" castsShadows="true" receiveShadows="true" materialIds="17"/>
+        <Shape name="colShape" translation="0 0.047765 -0.000442" shapeId="6" static="true" collisionFilterGroup="0x601c" collisionFilterMask="0xfffffbff" nodeId="65" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12"/>
+      </Shape>
+      <TransformGroup name="tipOcclusionUpdateAreas" rotation="0 -90 0" nodeId="66">
+        <TransformGroup name="tipOcclusionUpdateAreaStart01" translation="-8 0 -7.22475" nodeId="67">
+          <TransformGroup name="tipOcclusionUpdateAreaEnd01" translation="12.2898 0 15" nodeId="68"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="ai" rotation="0 -90 0" nodeId="69">
+        <TransformGroup name="aiUpdateAreaStart01" translation="-8 0 -8" nodeId="70">
+          <TransformGroup name="aiUpdateAreaEnd01" translation="16 0 15" nodeId="71"/>
+        </TransformGroup>
+      </TransformGroup>
+      <Shape name="container02" lockedgroup="true" translation="-5.41484 0 -4.93346" rotation="0 90 0" shapeId="7" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="262" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="8" clipDistance="300" nodeId="263" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="9" clipDistance="80" nodeId="264" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container02" lockedgroup="true" translation="-5.41484 0 7.60125" rotation="0 90 0" shapeId="7" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="265" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="8" clipDistance="300" nodeId="266" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="9" clipDistance="80" nodeId="267" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container02" lockedgroup="true" translation="-5.41484 0 5.03348" rotation="0 90 0" shapeId="7" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="268" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="8" clipDistance="300" nodeId="269" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="9" clipDistance="80" nodeId="270" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container02" lockedgroup="true" translation="-5.41484 0 2.57077" rotation="0 90 0" shapeId="7" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="271" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="8" clipDistance="300" nodeId="272" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="9" clipDistance="80" nodeId="273" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container01" lockedgroup="true" translation="-3.97539 0 0.11795" rotation="0 90 0" shapeId="10" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="274" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="11" clipDistance="300" nodeId="275" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="12" clipDistance="80" nodeId="276" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container01" lockedgroup="true" translation="-3.97539 0 -2.38561" rotation="0 90 0" shapeId="10" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="277" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="11" clipDistance="300" nodeId="278" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="12" clipDistance="80" nodeId="279" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container01" lockedgroup="true" translation="-3.97539 0 -7.62958" rotation="0 90 0" shapeId="10" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="280" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="11" clipDistance="300" nodeId="281" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="12" clipDistance="80" nodeId="282" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container01" lockedgroup="true" translation="-5.72808 2.54639 5.0761" rotation="0 90 0" shapeId="10" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="283" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="11" clipDistance="300" nodeId="284" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="12" clipDistance="80" nodeId="285" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container01" lockedgroup="true" translation="-3.97539 2.62048 -2.38561" rotation="0 90 0" shapeId="10" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="286" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="11" clipDistance="300" nodeId="287" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="12" clipDistance="80" nodeId="288" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+      <Shape name="container01" lockedgroup="true" translation="-4.57532 2.55265 -4.92429" rotation="0 90 0" shapeId="10" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="289" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="12">
+        <Shape name="vis" shapeId="11" clipDistance="300" nodeId="290" castsShadows="true" receiveShadows="true" materialIds="167"/>
+        <Shape name="decal" shapeId="12" clipDistance="80" nodeId="291" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="168"/>
+      </Shape>
+    </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="65">
+      <Attribute name="noTireTracks" type="boolean" value="true"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

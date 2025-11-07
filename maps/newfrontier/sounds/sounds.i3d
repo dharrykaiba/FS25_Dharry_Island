@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="sounds.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="$data/sounds/maps/mapUS/details/anmlDuckYell_01.wav"/>
+    <File fileId="2" filename="$data/sounds/maps/mapUS/details/anmlDuckYell_02.wav"/>
+    <File fileId="3" filename="$data/sounds/maps/mapUS/details/anmlDuckYell_03.wav"/>
+    <File fileId="6" filename="$data/sounds/maps/mapUS/details/partyMusicIndoor.ogg"/>
+    <File fileId="7" filename="$data/sounds/maps/mapUS/fauna/hawk/ambHawkScreamsFreedomField_01.wav"/>
+    <File fileId="8" filename="$data/sounds/maps/mapUS/fauna/hawk/ambHawkScreamsFreedomField_02.wav"/>
+    <File fileId="9" filename="$data/sounds/maps/mapUS/fauna/hawk/ambHawkScreamsFreedomField_03.wav"/>
+    <File fileId="12" filename="$data/sounds/maps/shared/waterStreams/ambWaterStreamSoft_01.ogg"/>
+    <File fileId="13" filename="$data/sounds/maps/shared/waterStreams/ambWaterStream_02.ogg"/>
+    <File fileId="5" filename="$data/sounds/placeables/generators/objElectricGenerator_01.ogg"/>
+    <File fileId="4" filename="$data/sounds/placeables/generators/placeWindWheelMov_01.ogg"/>
+    <File fileId="10" filename="$data/sounds/silence/Silence10Sec_01.wav"/>
+    <File fileId="11" filename="$data/sounds/silence/Silence5Sec_01.wav"/>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes externalShapesFile="sounds.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="audio_group" nodeId="818780">
+      <TransformGroup name="environment" nodeId="818781">
+        <TransformGroup name="animals" nodeId="818782" viewerSpacialityPreventMask="0x1">
+          <TransformGroup name="ducks" nodeId="818783">
+            <AudioSource name="anmlDuckYell_01" translation="432.441 27.2378 313.556" rotation="-0.341246 -25.022 -8.74203" nodeId="818800" fileIds="1 2 3" range="28" innerRange="12" volume="1" loops="0" audioGroup="ENVIRONMENT" randomPlayback="true" probabilities="0.7 0.7 0.7" retriggerDelay="2 8"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="debris" nodeId="818993"/>
+        <AudioSource name="placeWindWheelMov_01" translation="-945.656 48.0565 -453.893" nodeId="819310" fileIds="4" range="120" innerRange="30" volume="0.154" loops="0" audioGroup="ENVIRONMENT"/>
+        <AudioSource name="objElectricGenerator_01" translation="-750.047 38.9678 -12.8816" nodeId="819312" fileIds="5" range="66" innerRange="30" volume="0.163" loops="0" audioGroup="ENVIRONMENT"/>
+        <AudioSource name="partyMusicIndoor" translation="-758.569 35.0033 -57.5606" rotation="0 72.2781 0" nodeId="819314" fileIds="6" range="11" innerRange="1" volume="0.602" loops="0" audioGroup="RADIO"/>
+      </TransformGroup>
+      <TransformGroup name="details" nodeId="819099">
+        <TransformGroup name="Field" nodeId="819138">
+          <TransformGroup name="Empty" nodeId="819139"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="fauna" nodeId="819235">
+        <TransformGroup name="hawk" nodeId="819236">
+          <AudioSource name="ambHawkField_01" translation="-49.6966 158.634 135.771" nodeId="819237" fileIds="7 8 9 10 11" range="854" innerRange="500" volume="1" loops="1" audioGroup="ENVIRONMENT" minuteOfDayStart="720" minuteOfDayEnd="780" dayOfYearStart="200" dayOfYearEnd="230"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="rivers" nodeId="819239" viewerSpacialityPreventMask="0x1">
+        <TransformGroup name="river6" nodeId="819265">
+          <Shape name="spline" translation="710.652 64.2215 -434.032" rotation="-5.4178e-06 67.9266 8.54661e-06" shapeId="1" nodeId="819266" castsShadows="false" receiveShadows="false" distanceBlending="false"/>
+          <TransformGroup name="soundNode" translation="441.809 36.6609 416.929" nodeId="819267">
+            <AudioSource name="ambWaterStreamSoft_01" nodeId="819332" fileIds="12" range="100" innerRange="30" volume="0.378001" loops="0" audioGroup="ENVIRONMENT"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <AudioSource name="ambWaterStream_02" translation="440.179 28.9805 342.565" rotation="0 -0 -1.55295" nodeId="819322" fileIds="13" range="100" innerRange="30" volume="0.537" loops="0" audioGroup="ENVIRONMENT"/>
+    </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="819265">
+      <Attribute name="onCreate" type="scriptCallback" value="AmbientSoundUtil.onCreateMovingSound"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

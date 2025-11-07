@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="destructibleRocksSpots.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.2"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="rockMissionSpots" nodeId="270920">
+      <TransformGroup name="spot1" translation="-647.772 22.3869 286.355" nodeId="270921"/>
+      <TransformGroup name="spot2" translation="-325.086 32.8469 -112.186" nodeId="270922"/>
+      <TransformGroup name="spot3" translation="-403.301 56.2475 -284.708" nodeId="270923"/>
+      <TransformGroup name="spot4" translation="-366.774 63.3257 -370.327" nodeId="270924"/>
+      <TransformGroup name="spot5" translation="-218.18 52.7276 -375.829" nodeId="270925"/>
+      <TransformGroup name="spot6" translation="-285.571 63.4508 -516.597" nodeId="270926"/>
+    </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="270921">
+      <Attribute name="radius" type="float" value="20"/>
+    </UserAttribute>
+    <UserAttribute nodeId="270922">
+      <Attribute name="radius" type="float" value="20"/>
+    </UserAttribute>
+    <UserAttribute nodeId="270923">
+      <Attribute name="radius" type="float" value="13"/>
+    </UserAttribute>
+    <UserAttribute nodeId="270924">
+      <Attribute name="radius" type="float" value="20"/>
+    </UserAttribute>
+    <UserAttribute nodeId="270925">
+      <Attribute name="radius" type="float" value="14"/>
+    </UserAttribute>
+    <UserAttribute nodeId="270926">
+      <Attribute name="radius" type="float" value="16"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

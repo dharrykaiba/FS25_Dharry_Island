@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<map width="2048" height="2048" imageFilename="maps/newfrontier/textures/ui/overview.png"  mapFieldColor="0.1500 0.1195 0.0953" mapGrassFieldColor="0.1470 0.1441 0.0823" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="D:\Farming Simulator 2025\shared\xml\schema\mission00.xsd">
+    <filename>maps/newfrontier/newfrontier_69.i3d</filename>
+
+    <culling xzOffset="100" maxY="800"/>
+    <densityMap revision="1" />
+    <terrainLodTexture revision="1" />
+    <splitShapes revision="1" />
+    <tipCollision revision="1" />
+    <placementCollision revision="1" />
+    <navigationCollision revision="1" />
+    
+    <shop filename="$data/store/ui/shop.xml" />
+    <storeItems filename="maps/newfrontier/config/storeItems.xml" />
+
+    <!--<guidedTours>
+        <guidedTour name="intro" filename="$data/maps/mapUS/guidedTour/guidedTour_intro.xml" />
+    </guidedTours>-->
+
+    <sounds filename="maps/newfrontier/sounds/sounds.xml" />
+    <environment filename="$data/maps/mapUS/config/environment.xml" />
+    <weed filename="$data/maps/mapUS/config/weed.xml" />
+    <fieldGround filename="$data/maps/mapUS/config/fieldGround.xml" />
+    <farmlands filename="maps/newfrontier/config/farmlands_69.xml" />
+    <fields filename="maps/newfrontier/config/fields.xml" />
+    <aiSystem filename="$data/maps/mapUS/config/aiSystem.xml" />
+
+    <animals filename="$dataS/character/animals.xml">
+        <names filename="$dataS/character/animalNames.xml" />
+        <food filename="$dataS/character/animalFood.xml" />
+    </animals>
+
+    <npcs filename="$data/maps/maps_npcs.xml" />
+    <wildlife filename="$data/animals/wildlife/wildlife.xml" />
+
+    <licensePlates filename="$data/maps/mapUS/licensePlates/licensePlatesUS.xml"/>
+    <!-- <collectibles filename="maps/newfrontier/config/collectibles.xml" />-->
+    <hotspots>
+        <!-- <placeableHotspot type="SHOP" text="$l10n_vehicle_shop" worldPosition="-757.346 -56.100" teleportWorldPosition="-757.346 33.983 -56.100" /> -->
+        <!-- <placeableHotspot type="SHOP_ANIMAL" text="$l10n_animals_dealer" worldPosition="-891.100 -464.972" teleportWorldPosition="-891.100 31.4 -464.972" /> -->
+    </hotspots>
+
+    <helpline filename="$dataS/helpLine.xml" />
+    <gameplayHints filename="$dataS/gameplayHints.xml" />
+
+    <missions vehicleFilename="$dataS/missionVehicles.xml">
+        <deadwoodMission treeType="DEADWOOD">
+            <spots filename="maps/newfrontier/missions/deadwoodSpots.i3d" />
+        </deadwoodMission>
+        <treeTransportMission treeType="TRANSPORT">
+            <spots filename="maps/newfrontier/missions/transportSpots.i3d" />
+        </treeTransportMission>
+        <destructibleRockMission>
+            <spots filename="maps/newfrontier/missions/destructibleRocksSpots.i3d" />
+            <marker filename="$data/shared/assets/marker/rockMissionFlag.i3d" />
+        </destructibleRockMission>
+    </missions>
+
+    <treeTypes maxNumTrees="35000" />
+    <bales filename="maps/newfrontier/config/maps_bales.xml"/>
+    <!-- <bales filename="$data/maps/maps_bales.xml"/> -->
+    <motionPathEffects filename="$data/effects/motionPathEffects.xml"/>
+    <fruitTypes>
+        <fruitType filename="$data/foliage/meadow/meadowUS/meadowUS.xml"/>
+    </fruitTypes>
+
+   
+
+    <fruitTypeCategories>
+        <fruitTypeCategory name="MOWER">MEADOW</fruitTypeCategory>
+    </fruitTypeCategories>
+
+    <additionalFiles>
+        <additionalFile filename="$data/shared/materialHolders/tensionBelts/tensionBeltMaterialHolder.i3d" />
+        <additionalFile filename="$data/shared/materialHolders/tireTrackMaterialHolder.i3d" />
+        <additionalFile filename="$data/shared/materialHolders/waterSimulationMaterialHolder.i3d" />
+        <additionalFile filename="$data/fillPlanes/fillPlane_materialHolder.i3d" />
+        <additionalFile filename="$data/objects/bales/wrapBale_materialHolder.i3d" />
+        <additionalFile filename="$data/effects/effects.xml" />
+    </additionalFiles>
+
+    <!-- add all foliage layers that are not fruits. You need to define these foliage layers to be able to remove them with a cultivator or plow -->
+    <decoFoliages>
+        <decoFoliage layerName="decoFoliage" startChannel="0" numChannels="4" mowable="true"/>
+        <decoFoliage layerName="forestPlants" startChannel="0" numChannels="4" mowable="true"/>
+        <decoFoliage layerName="waterPlants" startChannel="0" numChannels="4" mowable="true"/>
+        <decoFoliage layerName="decoBushUS" startChannel="0" numChannels="4" />
+        <decoFoliage layerName="decoBush" startChannel="0" numChannels="4" />
+
+        <mapping name="grassShort" layerName="decoFoliage" state="9"/>
+    </decoFoliages>
+
+    <paintableFoliages>
+        <paintableFoliage layerName="meadow" startChannel="0" numStateChannels="4" />
+        <paintableFoliage layerName="decoBushUS" startChannel="0" numStateChannels="4" />
+        <paintableFoliage layerName="decoFoliage" startChannel="0" numStateChannels="4" />
+        <paintableFoliage layerName="forestPlants" startChannel="0" numStateChannels="4" />
+        <paintableFoliage layerName="waterPlants" startChannel="0" numStateChannels="4" />
+    </paintableFoliages>
+
+    <!-- paintable ground types - need to be defined in map.i3d node TerrainTransformGroup|CombinedLayer -->
+    <groundTypeMappings>
+    <!-- Base -->
+    <!-- Standard -->
+        <groundTypeMapping type="asphalt"               title="$l10n_groundType_asphalt" layer="ASPHALT" />
+        <groundTypeMapping type="asphalt2"              title="$l10n_groundType_asphalt" layer="ASPHALT_CRACKS" />
+        <groundTypeMapping type="asphalt3"              title="$l10n_groundType_asphalt" layer="ASPHALT_DARK" />
+        <groundTypeMapping type="asphalt4"              title="$l10n_groundType_asphalt" layer="ASPHALT_DUSTY" />
+        
+        <groundTypeMapping type="gravel"                title="$l10n_groundType_gravel" layer="GRAVEL" />
+        <groundTypeMapping type="gravel2"               title="$l10n_groundType_gravel" layer="GRAVELSMALL" />
+        <groundTypeMapping type="dirt3"                 title="$l10n_groundType_gravel" layer="DIRT_GRAVEL" />
+
+        <groundTypeMapping type="forestGround"          title="$l10n_groundType_forestGround" layer="FOREST_GRASS" />
+        <groundTypeMapping type="forestGround"          title="$l10n_groundType_forestGround" layer="FOREST_GROUND" />
+        <groundTypeMapping type="forestGround"          title="$l10n_groundType_forestGround" layer="FOREST_STONES" />
+        <groundTypeMapping type="forestGround"          title="$l10n_groundType_forestGround" layer="FOREST_ROOTS" />
+        <groundTypeMapping type="forestGround"          title="$l10n_groundType_forestGround" layer="FOREST_LEAVES" />
+        <groundTypeMapping type="forestGround"          title="$l10n_groundType_forestGround" layer="FOREST_NEEDELS" />
+        <groundTypeMapping type="rock"                  title="$l10n_groundType_rock" layer="FOREST_ROCK" />
+
+        <groundTypeMapping type="grass"                 title="$l10n_groundType_grass" layer="GRASS" />
+        <groundTypeMapping type="grass2"                title="$l10n_groundType_grass" layer="GRASS_DIRT" />
+        <groundTypeMapping type="grass3"                title="$l10n_groundType_grass" layer="GRASS_MOSS" />
+        <groundTypeMapping type="grass4"                title="$l10n_groundType_grass" layer="GRASS_PATCHY" />
+        <groundTypeMapping type="grass5"                title="$l10n_groundType_grass" layer="GRASSFRESH_MID" />
+        <groundTypeMapping type="grass6"                title="$l10n_groundType_grass" layer="GRASSFRESH_SHORT" />
+        <groundTypeMapping type="grass7"                title="$l10n_groundType_grass" layer="GRASSFRESH_CLOVERS" />
+        <groundTypeMapping type="grass8"                title="$l10n_groundType_grass" layer="GRASSDRY" />
+        <groundTypeMapping type="grass9"                title="$l10n_groundType_grass" layer="GRASSCUT" />
+
+        <groundTypeMapping type="moss"                  title="$l10n_groundType_rock" layer="MOSS_PEBBLES" />
+        <groundTypeMapping type="moss2"                 title="$l10n_groundType_rock" layer="MOSS_STONES" />
+        <groundTypeMapping type="moss3"                 title="$l10n_groundType_rock" layer="MOSS_ROCKS" />
+        <groundTypeMapping type="rock"                  title="$l10n_groundType_rock" layer="MOUNTAINROCK" />
+
+        <groundTypeMapping type="animalMud"             title="$l10n_groundType_animalMud" layer="MUD" />
+        <groundTypeMapping type="animalMud2"            title="$l10n_groundType_animalMud" layer="MUD_PEBBLES" />
+        <groundTypeMapping type="animalMud3"            title="$l10n_groundType_animalMud" layer="MUD_GRASS" />
+        <groundTypeMapping type="animalMud4"            title="$l10n_groundType_animalMud" layer="MUD_MOSS" />
+        <groundTypeMapping type="animalMud5"            title="$l10n_groundType_animalMud" layer="MUD_LEAVES" />
+        <groundTypeMapping type="dirt"                  title="$l10n_groundType_animalMud" layer="MUDLIGHT" />
+        <groundTypeMapping type="dirt2"                 title="$l10n_groundType_animalMud" layer="MUDLIGHT_PEBBLES" />
+        <groundTypeMapping type="animalMud6"            title="$l10n_groundType_animalMud" layer="MUD_TRACKS" />
+
+        <groundTypeMapping type="concrete"              title="$l10n_groundType_concrete" layer="CONCRETE" />
+        <groundTypeMapping type="concrete2"             title="$l10n_groundType_concrete" layer="CONCRETE_SHATTERED" />
+        <groundTypeMapping type="concrete3"             title="$l10n_groundType_concrete" layer="CONCRETE_PEBBLES" />
+        <groundTypeMapping type="concrete4"             title="$l10n_groundType_concrete" layer="CONCRETE_GRAVEL" />
+        <groundTypeMapping type="concrete5"             title="$l10n_groundType_concrete" layer="CONCRETE_DIRT" />
+    <!-- Special -->
+        <groundTypeMapping type="tiles01"               title="$l10n_groundType_cobblestones" layer="ROCK_FLOOR_TILES" />
+        <groundTypeMapping type="tiles02"               title="$l10n_groundType_flagstones" layer="ROCK_FLOOR_TILES_PATTERN" />
+    </groundTypeMappings>
+    <vertexBufferMemoryUsage>10870528</vertexBufferMemoryUsage>
+    <indexBufferMemoryUsage>2991872</indexBufferMemoryUsage>
+    <textureMemoryUsage>561250304</textureMemoryUsage>
+</map>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="chickenNetFence.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.3"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="$data/placeables/brandless/fences/husbandries/chickenNetFence/chickenNetFencePillar_diffuse.png"/>
+    <File fileId="3" filename="$data/placeables/brandless/fences/husbandries/chickenNetFence/chickenNetFencePillar_normal.png"/>
+    <File fileId="4" filename="$data/placeables/brandless/fences/husbandries/chickenNetFence/chickenNetFencePillar_specular.png"/>
+    <File fileId="8" filename="$data/placeables/brandless/fences/husbandries/chickenNetFence/chickenNetFence_diffuse.png"/>
+    <File fileId="9" filename="$data/placeables/brandless/fences/husbandries/chickenNetFence/chickenNetFence_normal.png"/>
+    <File fileId="10" filename="$data/placeables/brandless/fences/husbandries/chickenNetFence/chickenNetFence_specular.png"/>
+    <File fileId="5" filename="$data/shaders/placeableShader.xml"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="chickenNetFence_mat" materialId="5" alphaBlending="true" customShaderId="5" customShaderVariation="vertexOffset">
+      <Texture fileId="8"/>
+      <Normalmap fileId="9"/>
+      <Glossmap fileId="10"/>
+    </Material>
+    <Material name="chickenNetFencePillar_mat" materialId="6" customShaderId="5">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="lambert1" materialId="7" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="chickenNetFence.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="pole01" nodeId="13">
+      <Shape name="col" shapeId="1" visibility="false" nodeId="14" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+      <Shape name="visual" shapeId="2" visibility="false" clipDistance="70" nodeId="15" castsShadows="true" receiveShadows="true" materialIds="6"/>
+    </TransformGroup>
+    <TransformGroup name="panel01" nodeId="16">
+      <Shape name="col" translation="0.000595 0.739789 0" shapeId="3" visibility="false" nodeId="17" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+      <Shape name="visual" shapeId="4" visibility="false" clipDistance="150" nodeId="18" castsShadows="true" receiveShadows="true" materialIds="5"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

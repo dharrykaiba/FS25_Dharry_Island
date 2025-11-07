@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeables version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/savegame_placeables.xsd">
+    <!-- Main Farm -->
+
+
+    <!--  Sawmill Area -->
+
+    <!-- Sell Points -->
+    <!-- 🪵 Sawmill Area / Wood Sell Point -->
+    <placeable modName="FS25_Dharry_Island"
+        filename="$moddir$FS25_Dharry_Island/placeables/woodSellPoint/woodSellPoint.xml"
+        uniqueId="placeable_WoodSellPoint_001"
+        position="-118.900 21.691 90.822"
+        rotation="0 180 0"
+        age="0.000000" price="50000.000000" farmId="0">
+        <customImage filename="$mapdir$/placeables/icons/store_WoodSellPoint.png" />
+    </placeable>
+    <!-- Dharry Market -->
+    <placeable modName="FS25_Dharry_Island"
+        filename="$moddir$FS25_Dharry_Island/placeables/sellingStations/DharryMarket.xml"
+        uniqueId="placeable_DharryMarket_001"
+        position="-119.531 21.691 100.822"
+        rotation="0 180 0"
+        age="0.000000" price="70000.000000" farmvId="0">
+        <customImage filename="$mapdir$/placeables/icons/store_Dharry.png" />
+    </placeable>
+
+    <!-- animal shop (moved group) -->
+    <placeable modName="FS25_Dharry_Island"
+        filename="$moddir$FS25_Dharry_Island/maps/newfrontier/assets/animalShopHotSpot.xml"
+        position="-806.193 17.698 70.944" rotation="0 0 0" age="0.000000" price="0.000000"
+        farmId="0">
+        <customImage filename="$mapdir$/maps/newfrontier/textures/ui/store_animaldealer.png" />
+    </placeable>
+
+    <!-- FENCES ANIMAL DEALER (moved with offset) -->
+    <placeable filename="data/placeables/brandless/fences/husbandries/cowFence/cowFence.xml"
+        position="0.000 -151.000 0.000"
+        rotation="0.00 0.00 0.00" price="100.000000" farmId="0">
+        <newFence>
+            <segment start="-832.478 19.098 16.549" end="-831.822 20.308 -19.757" id="SEGMENT" />
+            <segment start="-831.822 20.308 -19.757" end="-777.977 20.583 -13.274" id="SEGMENT" />
+            <segment start="-777.977 20.583 -13.274" end="-780.018 19.496 19.429" id="SEGMENT" />
+            <segment start="-780.018 19.496 19.429" end="-832.478 19.098 16.549" id="SEGMENT" />
+            <segment start="-777.403 18.170 55.701" end="-804.399 18.059 54.944" id="SEGMENT" />
+            <segment start="-804.399 18.059 54.944" end="-813.051 18.139 50.611" id="SEGMENT" />
+            <segment start="-813.051 18.139 50.611" end="-822.035 18.112 50.469" id="SEGMENT" />
+            <segment start="-822.035 18.112 50.469" end="-821.295 19.014 21.642" id="SEGMENT" />
+            <segment start="-821.295 19.014 21.642" end="-778.753 19.361 23.602" id="SEGMENT" />
+            <segment start="-778.753 19.361 23.602" end="-777.403 18.170 55.701" id="SEGMENT" />
+        </newFence>
+    </placeable>
+
+    <placeable filename="data/placeables/brandless/fences/husbandries/level01/fencesFarmLevel01.xml"
+        position="0.000 -151.000 0.000" rotation="0.00 0.00 0.00" price="100.000000" farmId="0">
+        <newFence>
+            <segment start="-826.802 18.987 21.281" end="-826.235 17.918 57.876" id="SEGMENT" />
+            <segment start="-826.235 17.918 57.876" end="-862.795 17.878 57.565" id="SEGMENT" />
+            <segment start="-862.795 17.878 57.565" end="-860.280 18.846 21.051" id="SEGMENT" />
+            <segment start="-860.280 18.846 21.051" end="-826.802 18.987 21.281" id="SEGMENT" />
+        </newFence>
+    </placeable>
+
+    <placeable
+        filename="data/placeables/brandless/fences/husbandries/sheepNetFence/sheepNetFence.xml"
+        position="0.000 -151.000 0.000" rotation="0.00 0.00 0.00" price="100.000000" farmId="0">
+        <newFence>
+            <segment start="-825.581 18.000 54.625" end="-812.990 18.041 54.835" id="SEGMENT" />
+            <segment start="-812.990 18.041 54.835" end="-808.515 17.976 58.078" id="SEGMENT" />
+            <segment start="-808.515 17.976 58.078" end="-808.967 17.829 64.375" id="SEGMENT" />
+            <segment start="-808.967 17.829 64.375" end="-825.532 17.794 64.306" id="SEGMENT" />
+            <segment start="-825.581 18.000 54.625" end="-825.535 17.808 63.225" id="SEGMENT" />
+        </newFence>
+    </placeable>
+
+    <placeable filename="data/placeables/brandless/fences/husbandries/level03/fencesFarmLevel03.xml"
+        position="0.000 -151.000 0.000" rotation="0.00 0.00 0.00" price="100.000000" farmId="0">
+        <newFence>
+            <segment start="-777.481 18.061 59.596" end="-778.555 17.381 103.067" id="SEGMENT" />
+            <segment start="-778.555 17.381 103.067" end="-798.999 17.378 100.437" id="SEGMENT" />
+            <segment start="-798.999 17.378 100.437" end="-798.519 17.955 59.951" id="SEGMENT" />
+            <segment start="-798.519 17.955 59.951" end="-777.481 18.061 59.596" id="SEGMENT" />
+        </newFence>
+    </placeable>
+
+    <placeable filename="data/placeables/brandless/fences/US/fence13/fence13.xml"
+        position="0.000 -151.000 0.000" rotation="0.00 0.00 0.00" price="150.000000" farmId="0">
+        <newFence>
+            <segment start="-820.487 17.334 64.884" end="-878.084 17.743 64.346" id="SEGMENT" />
+            <segment start="-878.084 17.743 64.346" end="-878.584 17.564 136.684" id="SEGMENT" />
+            <segment start="-878.584 17.743 136.684" end="-806.010 17.675 138.612" id="SEGMENT" />
+            <segment start="-806.010 17.743 138.612" end="-805.966 17.686 134.612" id="END" />
+            <segment start="-820.487 17.334 64.884" end="-816.488 17.792 64.951" id="END" />
+        </newFence>
+    </placeable>
+
+
+    <!-- warehouse -->
+
+
+</placeables>

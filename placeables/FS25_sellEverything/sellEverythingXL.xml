@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="sellingStation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>
+			<en>Sell Everything XL</en>
+			<de>Alles verkaufen XL</de>
+			<fr>Vendre tout XL</fr>
+		</name>
+		<functions>
+            <function>$l10n_function_sellEverything</function>
+        </functions>
+        <image>store_sellEverythingXL.dds</image>
+        <price>1000</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>placeable</species>
+        <category>sellingPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>sellingPoints</tab>
+        </brush>
+        <vertexBufferMemoryUsage>128768</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>20992</indexBufferMemoryUsage>
+        <textureMemoryUsage>2162688</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>sellEverythingXL.i3d</filename>
+        <boughtWithFarmland>true</boughtWithFarmland>
+        <buysFarmland priceScale="1">false</buysFarmland>
+        <canBeDeleted>true</canBeDeleted>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+            <testArea startNode="testArea1Start" endNode="testArea1End" />
+        </testAreas>
+		<sounds>
+            <place template="largeImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearArea1Start" widthNode="clearArea1Width" heightNode="clearArea1Height"/>	
+	</clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+            <levelArea startNode="levelArea1Start" widthNode="levelArea1Width" heightNode="levelArea1Height"/>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas></indoorAreas>
+	
+	<tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateArea1Start" endNode="tipOcclusionUpdateArea1End" />
+    </tipOcclusionUpdateAreas>
+	
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateArea1Start" endNode="tipOcclusionUpdateArea1End" />
+        </updateAreas>
+    </ai>
+	
+	<hotspots>
+        <hotspot type="UNLOADING" teleportNode="unloadTriggerMarker" />
+    </hotspots>
+	
+	<triggerMarkers>
+        <triggerMarker node="unloadTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d"/>	
+        <triggerMarker node="unloadWoodTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconExclamationMark.i3d" />
+    </triggerMarkers>
+
+    <sellingStation appearsOnStats="true" supportsExtension="false" litersForFullPriceDrop="200000" fullPriceRecoverHours="48">
+        <unloadTrigger exactFillRootNode="unloadTrigger" aiNode="unloadTriggerAINode" fillTypeCategories="BULK LIQUID PIECE SLURRYTANK SPRAYER ANIMAL PRODUCT PRODUCT_BGA SELLINGSTATION_FIELDFRUITS SELLINGSTATION_BALES" fillTypes="WOOD GRAPE GOATMILK" fillTypesExclude="SNOW ROADSALT CHICKEN CHICKEN_ROOSTER GOAT" priceScale="1"/>
+        <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypeCategories="PIECE PRODUCT BULK LIQUID SPRAYER SLURRYTANK SELLINGSTATION_PRODUCTS SELLINGSTATION_PRODUCTSFOOD"  fillTypes="POTATO BEETROOT CARROT PARSNIP GRAPE MILK BUFFALOMILK SILAGE_ADDITVE SEEDS RICE_SAPLINGS BALE_WRAP BALE_TWINE BALE_NET GOATMILK WOOD" fillTypesExclude="SNOW ROADSALT CHICKEN CHICKEN_ROOSTER GOAT" priceScale="1"/>
+		<baleTrigger triggerNode="baleTrigger" aiNode="unloadTriggerAINode" fillTypeCategories="SELLINGSTATION_BALES" deleteLitersPerSecond="10000"/>
+        <woodTrigger triggerNode="woodUnloadTrigger" autoUnload="true" aiNode="unloadTriggerAINode" fillTypes="WOOD" activationTriggerNode="woodSellActivationTrigger"/>
+		
+        <fillTypeCategory name="PRODUCT"          priceScale="1" supportsGreatDemand="true" disablePriceDrop="false" />
+        <fillTypeCategory name="PIECE"            priceScale="1" supportsGreatDemand="true" disablePriceDrop="false" />
+		<fillTypeCategory name="BULK"			  priceScale="1" supportsGreatDemand="true" disablePriceDrop="false" />
+        <fillTypeCategory name="LIQUID"           priceScale="1" supportsGreatDemand="true" disablePriceDrop="false" />
+		<fillTypeCategory name="SPRAYER"		  priceScale="1" supportsGreatDemand="true" disablePriceDrop="false" />
+        <fillTypeCategory name="SLURRYTANK"       priceScale="1" supportsGreatDemand="true" disablePriceDrop="false" />
+        <fillType name="WOOD"          			  priceScale="1" supportsGreatDemand="true" disablePriceDrop="false" />
+    </sellingStation>
+	
+    <i3dMappings>
+        <i3dMapping id="clearArea1Start" node="0>0|0" />
+        <i3dMapping id="clearArea1Width" node="0>0|0|0" />
+        <i3dMapping id="clearArea1Height" node="0>0|0|1" />
+        <i3dMapping id="levelArea1Start" node="0>1|0" />
+        <i3dMapping id="levelArea1Width" node="0>1|0|0" />
+        <i3dMapping id="levelArea1Height" node="0>1|0|1" />
+        <i3dMapping id="testArea1Start" node="0>2|0" />
+        <i3dMapping id="testArea1End" node="0>2|0|0" />
+        <i3dMapping id="tipOcclusionUpdateArea1Start" node="0>3|0" />
+        <i3dMapping id="tipOcclusionUpdateArea1End" node="0>3|0|0" />
+        <i3dMapping id="unloadTrigger" node="0>4|0" />
+        <i3dMapping id="unloadTriggerMarker" node="0>4|1" />
+		<i3dMapping id="unloadTriggerAINode" node="0>4|2" />
+		<i3dMapping id="baleTrigger" node="0>4|3" />
+		<i3dMapping id="palletTrigger" node="0>4|4" />
+		<i3dMapping id="woodSellActivationTrigger" node="0>4|5" />
+		<i3dMapping id="unloadWoodTriggerMarker" node="0>4|5|0" />
+		<i3dMapping id="woodUnloadTrigger" node="0>4|6" />
+    </i3dMappings>
+</placeable>

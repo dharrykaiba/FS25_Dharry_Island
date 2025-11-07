@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="simplePlaceable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>$l10n_station_wareHouse</name>
+        <image>maps/newfrontier/textures/ui/store_vehicleshop.png</image>
+        <price>10</price>
+        <showInStore>false</showInStore>
+        <canBeSold>false</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <dailyUpkeep>10</dailyUpkeep>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>tools</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>maps/newfrontier/assets/vehicleShop_HotspotIcon.i3d</filename>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" />
+
+
+    <hotspots>
+        <hotspot type="SHOP" text="$l10n_vehicle_shop" linkNode="hotspot_icon" teleportNode="hotspot_icon"/>
+    </hotspots>
+
+    <clearAreas></clearAreas>
+
+    <leveling></leveling>
+
+    <indoorAreas />
+
+    <tipOcclusionUpdateAreas/>
+
+    <ai>
+        <updateAreas/>
+    </ai>
+
+    <i3dMappings>
+        <i3dMapping id="hotspot_icon" node="0" />
+    </i3dMappings>
+</placeable>

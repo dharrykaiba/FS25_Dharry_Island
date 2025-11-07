@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="chickenBarnSmall" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+
+  <Files>
+    <File fileId="4" filename="$data/placeables/rudolfHormann/barnProps/animalFeedersChicken01_diffuse.png" />
+    <File fileId="5" filename="$data/placeables/rudolfHormann/barnProps/animalFeedersChicken01_normal.png" />
+    <File fileId="6" filename="$data/placeables/rudolfHormann/barnProps/animalFeedersChicken01_specular.png" />
+    <File fileId="1" filename="$data/shared/warningStripes_diffuse.png" />
+    <File fileId="2" filename="$data/shared/warningStripes_normal.png" />
+    <File fileId="3" filename="$data/shared/warningStripes_specular.png" />
+  </Files>
+
+  <Materials>
+    <Material name="lambert1" materialId="1" diffuseColor="0.5 0.5 0.5 1">
+    </Material>
+    <Material name="warningStripes_mat" materialId="3">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+    <Material name="animalFeedersChicken01_mat" materialId="2">
+      <Texture fileId="4"/>
+      <Normalmap fileId="5"/>
+      <Glossmap fileId="6"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="chickenBarnSmall.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="chickenBarnSmall" nodeId="1">
+      <TransformGroup name="clearAreas" nodeId="2">
+        <TransformGroup name="clearArea1Start" translation="-9.541549 0 -2.971994" nodeId="3">
+          <TransformGroup name="clearArea1Width" translation="17.995813 0 0" nodeId="4"/>
+          <TransformGroup name="clearArea1Height" translation="0 0 11.141085" nodeId="5"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="foliageAreas" nodeId="6">
+        <TransformGroup name="foliageArea1Start" translation="-8.783324 0 0.462795" nodeId="7">
+          <TransformGroup name="foliageArea1Width" translation="12.783324 0 0.000005" nodeId="8"/>
+          <TransformGroup name="foliageArea1Height" translation="0 0 6.94149" nodeId="9"/>
+        </TransformGroup>
+        <TransformGroup name="foliageArea2Start" translation="4 0 0.85905" nodeId="10">
+          <TransformGroup name="foliageArea2Width" translation="3.890115 0 0.000005" nodeId="11"/>
+          <TransformGroup name="foliageArea2Height" translation="0 0 6.54525" nodeId="12"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="levelAreas" nodeId="13">
+        <TransformGroup name="levelArea1Start" translation="-8.918988 0 -3.084998" nodeId="14">
+          <TransformGroup name="levelArea1Width" translation="15.740635 0 0" nodeId="15"/>
+          <TransformGroup name="levelArea1Height" translation="0 0 3.27498" nodeId="16"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="paintAreas" nodeId="17">
+        <TransformGroup name="paintArea1Start" translation="-9.419479 0 -0.001113" nodeId="18">
+          <TransformGroup name="paintArea1Width" translation="17.766722 0 0" nodeId="19"/>
+          <TransformGroup name="paintArea1Height" translation="0 0 7.872147" nodeId="20"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="testAreas" nodeId="21">
+        <TransformGroup name="testArea1Start" translation="-9.397858 -15 -2.983167" nodeId="22">
+          <TransformGroup name="testArea1End" translation="17.925125 22.739683 10.968553" nodeId="23"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="indoorAreas" nodeId="24">
+        <TransformGroup name="indoorArea1Start" translation="-9.081935 0 -3.250776" nodeId="25">
+          <TransformGroup name="indoorArea1Width" translation="17.292068 0 0" nodeId="26"/>
+          <TransformGroup name="indoorArea1Height" translation="0 0 3.259722" nodeId="27"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionUpdateAreas" nodeId="28">
+        <TransformGroup name="tipOcclusionUpdateArea1Start" translation="-10.136081 0 -3.869181" nodeId="29">
+          <TransformGroup name="tipOcclusionUpdateArea1End" translation="18.748739 0 12.201448" nodeId="30"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="palletAreas" translation="-5.396195 0 -1.355499" nodeId="31">
+        <Shape name="palletTrigger" translation="0.062224 1.449253 -0.095994" shapeId="1" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="32"/>
+        <TransformGroup name="palletArea1Start" translation="3.061337 0 0.564359" nodeId="33">
+          <TransformGroup name="palletArea1End" translation="-6.052498 0 0" nodeId="34"/>
+        </TransformGroup>
+        <TransformGroup name="palletArea2Start" translation="3.061 0 -0.885277" nodeId="35">
+          <TransformGroup name="palletArea2End" translation="-6.052 0 0" nodeId="36"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="navigationRootNode" nodeId="37">
+        <Shape name="navigationMeshShape" shapeId="2" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" clipDistance="300" nodeId="38"/>
+      </TransformGroup>
+      <TransformGroup name="food" nodeId="39">
+        <Shape name="foodPlane" translation="6.709992 0.165416 0.167916" shapeId="3" castsShadows="true" receiveShadows="true" materialIds="1" clipDistance="30" nodeId="40"/>
+        <Shape name="exactFillRootNodeFood" translation="5.206259 -0.016331 -1.254668" shapeId="4" static="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="41"/>
+        <TransformGroup name="foodPlaces" nodeId="42">
+          <TransformGroup name="foodPlace1" translation="5.871298 0.652674 0.025154" nodeId="43"/>
+          <TransformGroup name="foodPlace2" translation="3.758568 0.652674 -0.021365" nodeId="44"/>
+        </TransformGroup>
+        <Shape name="feeder1" translation="7.211162 0 0.169625" shapeId="5" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="150" nodeId="45"/>
+        <Shape name="feeder2" translation="6.208082 0 0.169625" shapeId="5" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="150" nodeId="46"/>
+        <Shape name="feeder3" translation="5.204347 0 0.169625" shapeId="5" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="150" nodeId="47"/>
+      </TransformGroup>
+      <TransformGroup name="visuals" translation="0 0.083184 0" nodeId="48">
+        <TransformGroup name="fences" translation="-0.464364 -0.083184 0.098476" nodeId="49">
+          <TransformGroup name="fence1" translation="0.464364 0 -0.098476" nodeId="50">
+            <TransformGroup name="fence1Node1" translation="2.7 0 0" nodeId="51"/>
+            <TransformGroup name="fence1Node2" translation="8.5 0 0" nodeId="52"/>
+            <TransformGroup name="fence1Node3" translation="8.5 0 8" nodeId="53"/>
+            <TransformGroup name="fence1Node4" translation="-9.524503 0 8" nodeId="54"/>
+            <TransformGroup name="fence1Node5" translation="-9.525 0 0" nodeId="55"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="warningStripes" translation="0 -0.083184 0" nodeId="56">
+          <TransformGroup name="markerFood" translation="5.25823 0.02 -1.337605" nodeId="57"/>
+          <TransformGroup name="markerEggs" translation="-6.992974 0.02 -0.124882" rotation="0 90 0" nodeId="58">
+            <Shape name="warningStripes01" translation="1.336411 0.000052 1.657469" shapeId="6" castsShadows="false" receiveShadows="true" nonRenderable="true" terrainDecal="true" materialIds="3" clipDistance="100" nodeId="59"/>
+          </TransformGroup>
+          <TransformGroup name="markerAnimals" translation="0.253485 0.02 -1.337605" nodeId="60"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="teleportNode" translation="0 0 -0.869208" nodeId="61"/>
+      <Shape name="infoTrigger" shapeId="7" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x110000" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="62"/>
+      <Shape name="loadingTrigger" translation="-1.887653 0 -2.449257" rotation="0 -90 0" shapeId="8" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x110000" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="63"/>
+      <TransformGroup name="collisions" nodeId="64">
+        <Shape name="collision" translation="6.195911 0.064429 0.17901" shapeId="9" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="65"/>
+        <Shape name="tipCollision" shapeId="10" static="true" collisionFilterGroup="0x18" collisionFilterMask="0x1" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="66"/>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="38">
+      <Attribute name="animalType" type="string" value="chicken"/>
+    </UserAttribute>
+  </UserAttributes>
+</i3D>
